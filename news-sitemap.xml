@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/ifpi-abre-inscricoes-para-cursos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:19:42-03:00</news:publication_date>
+      <news:title>IFPI abre inscrições para cursos gratuitos de Administração e Operador de Computador em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/sala-de-defesa-pessoal-homenageia-pm.html</loc>
     <news:news>
       <news:publication>
@@ -21,6 +32,17 @@
       </news:publication>
       <news:publication_date>2026-12-07T13:43:55-03:00</news:publication_date>
       <news:title>Homem é preso com arma após ameaçar a própria mãe em Cocal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/mppi-divulga-nota-sobre-afastamento-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:30:00-03:00</news:publication_date>
+      <news:title>MPPI divulga nota sobre afastamento de promotor e informa medidas para buscar perda do cargo</news:title>
     </news:news>
   </url>
   <url>
