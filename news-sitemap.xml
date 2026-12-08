@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/casal-e-preso-com-drogas-na-zona-rural.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:10:00-03:00</news:publication_date>
+      <news:title>Casal é preso com drogas na zona rural de cidade do Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/homem-e-conduzido-central-de-flagrantes.html</loc>
     <news:news>
       <news:publication>
@@ -24,14 +35,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://www.phbemnota.com/2026/12/casal-e-preso-com-drogas-na-zona-rural.html</loc>
+    <loc>https://www.phbemnota.com/2026/12/tce-pi-aponta-deficit-de-quase-2-mil.html</loc>
     <news:news>
       <news:publication>
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-08T00:30:00-03:00</news:publication_date>
-      <news:title>Casal é preso com drogas na zona rural de cidade do Piauí</news:title>
+      <news:publication_date>2026-12-08T00:04:00-03:00</news:publication_date>
+      <news:title>TCE-PI aponta déficit de quase 2 mil profissionais nas polícias Civil e Científica do Piauí</news:title>
     </news:news>
   </url>
   <url>
@@ -241,28 +252,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T10:00:00-03:00</news:publication_date>
       <news:title>Vereador Daniel Jackson anuncia cursinho preparatório gratuito para concurso da Guarda Civil de Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/equipamentos-de-academia-apreendidos-em.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T09:09:00-03:00</news:publication_date>
-      <news:title>Equipamentos de academia apreendidos em operação ligada a Parnaíba são destinados à Polícia Civil do Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/parnaibano-elias-araujo-fundador-do.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T09:00:00-03:00</news:publication_date>
-      <news:title>Parnaibano Elias Araújo, fundador do tradicional restaurante Camarão do Elias, em Teresina, morre aos 88 anos</news:title>
     </news:news>
   </url>
 </urlset>
