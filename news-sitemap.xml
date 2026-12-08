@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/sesapi-confirma-primeiro-caso-de-mpox.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:05:02-03:00</news:publication_date>
+      <news:title>Sesapi confirma primeiro caso de Mpox em Parnaíba; Piauí chega a sete registros</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/bairros-de-parnaiba-enfrentam-problemas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:04:58-03:00</news:publication_date>
+      <news:title>Bairros de Parnaíba enfrentam problemas no abastecimento após falha em sistema de bombeamento</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/icmbio-embarga-operacoes-com-minerio-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:00:00-03:00</news:publication_date>
+      <news:title>ICMBio embarga operações com minério de ferro no Porto Piauí após suspeita de contaminação em manguezal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/adolescente-e-apreendido-suspeito-de.html</loc>
     <news:news>
       <news:publication>
@@ -43,6 +76,17 @@
       </news:publication>
       <news:publication_date>2026-12-08T14:00:00-03:00</news:publication_date>
       <news:title>Adolescente de 17 anos é apreendido após realizar manobras perigosas com moto em cidade do Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/piaui-ataque-de-abelhas-deixa-suplente.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:10:00-03:00</news:publication_date>
+      <news:title>PIAUÍ: ataque de abelhas deixa suplente de vereador ferido e mata cadela da família</news:title>
     </news:news>
   </url>
   <url>
