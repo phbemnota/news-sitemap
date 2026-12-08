@@ -265,26 +265,4 @@
       <news:title>Parnaibano Elias Araújo, fundador do tradicional restaurante Camarão do Elias, em Teresina, morre aos 88 anos</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/populacao-comparece-e-aprova-ultima.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:38:06-03:00</news:publication_date>
-      <news:title>População comparece e aprova última edição de 2026 do Câmara nos Bairros em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/policia-federal-prende-dois-libaneses.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T08:00:00-03:00</news:publication_date>
-      <news:title>Polícia Federal prende dois libaneses suspeitos de obter passaportes brasileiros com documentos fraudulentos no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
