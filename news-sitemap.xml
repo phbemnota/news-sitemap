@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/sesc-miranda-osorio-celebra-formatura.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:58:00-03:00</news:publication_date>
+      <news:title>Sesc Miranda Osório celebra formatura de alunos do 9º ano em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/sesapi-confirma-primeiro-caso-de-mpox.html</loc>
     <news:news>
       <news:publication>
