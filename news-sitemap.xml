@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-conduzido-central-de-flagrantes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:03:00-03:00</news:publication_date>
+      <news:title>Homem é conduzido à Central de Flagrantes após nova ocorrência de violência doméstica em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/cranio-e-restos-mortais-sao-encontrados.html</loc>
     <news:news>
       <news:publication>
@@ -274,39 +285,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T08:00:00-03:00</news:publication_date>
       <news:title>Polícia Federal prende dois libaneses suspeitos de obter passaportes brasileiros com documentos fraudulentos no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/policia-civil-prende-suspeito-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:40:00-03:00</news:publication_date>
-      <news:title>Polícia Civil prende suspeito de participação em duplo homicídio no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/pm-prende-dois-homens-e-apreende-arma.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:28:00-03:00</news:publication_date>
-      <news:title>PM prende dois homens e apreende arma, cocaína e dinheiro durante operação no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/operacao-apreende-oito-motocicletas-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T07:03:00-03:00</news:publication_date>
-      <news:title>Operação apreende oito motocicletas e seis armas de gel durante fiscalização no Piauí</news:title>
     </news:news>
   </url>
 </urlset>
