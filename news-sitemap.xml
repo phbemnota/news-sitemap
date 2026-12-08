@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/cranio-e-restos-mortais-sao-encontrados.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T00:38:27-03:00</news:publication_date>
+      <news:title>Crânio e restos mortais são encontrados enterrados próximo a cajueiro no litoral do PI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/casal-e-preso-com-drogas-na-zona-rural.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T00:30:00-03:00</news:publication_date>
+      <news:title>Casal é preso com drogas na zona rural de cidade do Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-morre-e-mulher-fica-gravemente.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T00:03:01-03:00</news:publication_date>
+      <news:title>Homem morre e mulher fica gravemente ferida em acidente na BR-343, no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/policia-prende-suspeito-de-matar-homem.html</loc>
     <news:news>
       <news:publication>
@@ -10,6 +43,17 @@
       </news:publication>
       <news:publication_date>2026-12-07T22:50:21-03:00</news:publication_date>
       <news:title>Polícia prende suspeito de matar homem a tiros em calçada no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/colisao-entre-dois-caminhoes-deixa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00-03:00</news:publication_date>
+      <news:title>Colisão entre dois caminhões deixa motorista ferido na BR-316, no Piauí</news:title>
     </news:news>
   </url>
   <url>
