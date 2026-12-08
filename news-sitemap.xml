@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/policia-prende-suspeito-de-matar-homem.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:50:21-03:00</news:publication_date>
+      <news:title>Polícia prende suspeito de matar homem a tiros em calçada no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/ifpi-abre-inscricoes-para-cursos.html</loc>
     <news:news>
       <news:publication>
