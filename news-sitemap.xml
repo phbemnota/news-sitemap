@@ -243,15 +243,4 @@
       <news:title>Concurso oferece 101 vagas em cidade do Piauí; inscrições terminam nesta segunda-feira</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/anuncia-cursinho-preparatorio-gratuito.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T10:00:00-03:00</news:publication_date>
-      <news:title>Vereador Daniel Jackson anuncia cursinho preparatório gratuito para concurso da Guarda Civil de Parnaíba</news:title>
-    </news:news>
-  </url>
 </urlset>
