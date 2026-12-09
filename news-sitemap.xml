@@ -68,17 +68,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://www.phbemnota.com/2026/12/mae-passa-mal-ao-receber-noticia-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T07:02:00-03:00</news:publication_date>
-      <news:title>Mãe passa mal ao receber notícia de assassinato do filho e morre no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.phbemnota.com/2026/12/motorista-fica-gravemente-ferido-apos.html</loc>
     <news:news>
       <news:publication>
@@ -318,39 +307,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T13:43:55-03:00</news:publication_date>
       <news:title>Homem é preso com arma após ameaçar a própria mãe em Cocal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/mppi-divulga-nota-sobre-afastamento-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:30:00-03:00</news:publication_date>
-      <news:title>MPPI divulga nota sobre afastamento de promotor e informa medidas para buscar perda do cargo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/suspeito-de-tentar-fraudar-concurso-da.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:28:23-03:00</news:publication_date>
-      <news:title>Suspeito de tentar fraudar concurso da Polícia Militar é conduzido ao DRACO no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/motorista-embriagado-se-envolve-em-dois.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:02:00-03:00</news:publication_date>
-      <news:title>Motorista embriagado se envolve em dois acidentes e deixa sete feridos no Piauí</news:title>
     </news:news>
   </url>
 </urlset>
