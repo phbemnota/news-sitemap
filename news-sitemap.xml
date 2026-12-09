@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/justica-determina-demolicao-de-18.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:03:03-03:00</news:publication_date>
+      <news:title>Justiça determina demolição de 18 imóveis usados por organização criminosa em Luís Correia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/icmbio-aplica-multa-de-r-54-milhoes-ao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:10:00-03:00</news:publication_date>
+      <news:title>ICMBio aplica multa de R$ 5,4 milhões ao Porto Piauí por poluição com minério de ferro em manguezal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/carretas-com-pas-de-aerogeradores.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:02:00-03:00</news:publication_date>
+      <news:title>Carretas com pás de aerogeradores danificam praça durante manobra na BR-343 em Buriti dos Lopes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/prefeitura-abre-selecao-para.html</loc>
     <news:news>
       <news:publication>
@@ -318,17 +351,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T12:02:00-03:00</news:publication_date>
       <news:title>Motorista embriagado se envolve em dois acidentes e deixa sete feridos no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-reage-invasao-de-casa-mata.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:30:00-03:00</news:publication_date>
-      <news:title>Homem reage à invasão de casa, mata suspeito, mas também morre em cidade do Piauí</news:title>
     </news:news>
   </url>
 </urlset>
