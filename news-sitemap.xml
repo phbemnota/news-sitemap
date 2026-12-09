@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/dois-suspeitos-sao-presos-e-drogas-sao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:47:22-03:00</news:publication_date>
+      <news:title>Dois suspeitos são presos e drogas são apreendidas durante operação policial no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/operacao-prende-13-suspeitos-e.html</loc>
     <news:news>
       <news:publication>
