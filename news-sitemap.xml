@@ -298,15 +298,4 @@
       <news:title>Colisão entre dois caminhões deixa motorista ferido na BR-316, no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/ifpi-abre-inscricoes-para-cursos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:19:42-03:00</news:publication_date>
-      <news:title>IFPI abre inscrições para cursos gratuitos de Administração e Operador de Computador em Parnaíba</news:title>
-    </news:news>
-  </url>
 </urlset>
