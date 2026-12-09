@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/apos-problemas-com-agua-e-energia.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T23:30:31-03:00</news:publication_date>
+      <news:title>Após problemas com água e energia, Parnaíba enfrenta queda no sinal de telefonia móvel da Claro</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/sesc-miranda-osorio-celebra-formatura.html</loc>
     <news:news>
       <news:publication>
@@ -307,39 +318,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T07:00:00-03:00</news:publication_date>
       <news:title>Operação contra o crime organizado termina com duas prisões e apreensão de armas no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/oito-pessoas-sao-conduzidas-delegacia.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T00:25:00-03:00</news:publication_date>
-      <news:title>Oito pessoas são conduzidas à delegacia após apreensão de pistola em cidade do Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/picape-sobe-em-mureta-de-concreto-apos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T00:20:00-03:00</news:publication_date>
-      <news:title>Picape sobe em mureta de concreto após motorista perder controle na BR-343</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/concurso-oferece-101-vagas-em-cidade-do.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T00:00:00-03:00</news:publication_date>
-      <news:title>Concurso oferece 101 vagas em cidade do Piauí; inscrições terminam nesta segunda-feira</news:title>
     </news:news>
   </url>
 </urlset>
