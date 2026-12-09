@@ -298,26 +298,4 @@
       <news:title>UFDPar abre concurso com quatro vagas para professores e remuneração de quase R$ 15 mil em Parnaíba</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/promotor-acusado-de-cobrar-r-3-milhoes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:32:00-03:00</news:publication_date>
-      <news:title>Promotor acusado de cobrar R$ 3 milhões para arquivar investigação pode perder cargo no MPPI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/operacao-contra-o-crime-organizado.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:00:00-03:00</news:publication_date>
-      <news:title>Operação contra o crime organizado termina com duas prisões e apreensão de armas no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
