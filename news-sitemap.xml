@@ -35,6 +35,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.phbemnota.com/2026/12/prf-intensifica-fiscalizacao-nas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:12:00-03:00</news:publication_date>
+      <news:title>PRF intensifica fiscalização nas rodovias do Piauí durante a Operação Rodovida 2026/2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/homem-e-preso-com-81-involucros-de.html</loc>
     <news:news>
       <news:publication>
@@ -75,7 +86,7 @@
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-10T12:03:00-03:00</news:publication_date>
-      <news:title>Homem é preso após polícia encontrar revólver municiado em residência no Piauí</news:title>
+      <news:title>Polícia apreende pistola com numeração raspada durante operação no Piauí</news:title>
     </news:news>
   </url>
   <url>
@@ -296,17 +307,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T16:04:58-03:00</news:publication_date>
       <news:title>Bairros de Parnaíba enfrentam problemas no abastecimento após falha em sistema de bombeamento</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/icmbio-embarga-operacoes-com-minerio-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T16:00:00-03:00</news:publication_date>
-      <news:title>ICMBio embarga operações com minério de ferro no Porto Piauí após suspeita de contaminação em manguezal</news:title>
     </news:news>
   </url>
 </urlset>
