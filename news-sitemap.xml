@@ -265,26 +265,4 @@
       <news:title>PIAUÍ: ataque de abelhas deixa suplente de vereador ferido e mata cadela da família</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/casal-e-preso-com-drogas-na-zona-rural.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:10:00-03:00</news:publication_date>
-      <news:title>Casal é preso com drogas na zona rural de cidade do Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-conduzido-central-de-flagrantes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T07:03:00-03:00</news:publication_date>
-      <news:title>Homem é conduzido à Central de Flagrantes após nova ocorrência de violência doméstica em Parnaíba</news:title>
-    </news:news>
-  </url>
 </urlset>
