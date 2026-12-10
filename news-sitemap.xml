@@ -298,15 +298,4 @@
       <news:title>Polícia prende suspeito de matar homem a tiros em calçada no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/colisao-entre-dois-caminhoes-deixa.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T22:00:00-03:00</news:publication_date>
-      <news:title>Colisão entre dois caminhões deixa motorista ferido na BR-316, no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
