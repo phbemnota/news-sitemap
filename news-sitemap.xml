@@ -243,37 +243,4 @@
       <news:title>Dois suspeitos são presos e drogas são apreendidas durante operação policial no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/operacao-prende-13-suspeitos-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:30:00-03:00</news:publication_date>
-      <news:title>Operação prende 13 suspeitos e investiga movimentação de mais de R$ 20 milhões no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-com-mandado-por-violencia.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:01:00-03:00</news:publication_date>
-      <news:title>Homem com mandado por violência doméstica contra a mãe é preso durante festa no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/uespi-oferece-selecao-com-salario-de-r.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:00:00-03:00</news:publication_date>
-      <news:title>UESPI oferece seleção com salário de R$ 2,5 mil; inscrições seguem até 15 de dezembro</news:title>
-    </news:news>
-  </url>
 </urlset>
