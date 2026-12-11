@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/gta-em-parnaiba-carro-atravessa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T10:08:03-03:00</news:publication_date>
+      <news:title>“GTA em Parnaíba”: carro atravessa canteiro central da Pinheiro Machado e acessa rua paralela</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-por-trafico-de-drogas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T10:07:59-03:00</news:publication_date>
+      <news:title>Homem é preso por tráfico de drogas durante operação em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/aeronave-e-encontrada-em-meio-vegetacao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T10:07:53-03:00</news:publication_date>
+      <news:title>Aeronave é encontrada em meio à vegetação após possível pouso forçado no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/pastor-e-empresario-e-sequestrado-em.html</loc>
     <news:news>
       <news:publication>
@@ -241,17 +274,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T13:00:00-03:00</news:publication_date>
       <news:title>UESPI oferece seleção com salário de R$ 2,5 mil; inscrições seguem até 15 de dezembro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/justica-determina-demolicao-de-18.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T11:03:03-03:00</news:publication_date>
-      <news:title>Justiça determina demolição de 18 imóveis usados por organização criminosa em Luís Correia</news:title>
     </news:news>
   </url>
 </urlset>
