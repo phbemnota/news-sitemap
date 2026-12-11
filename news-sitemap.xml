@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/policia-realiza-buscas-em-sucata-no.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:44:32-03:00</news:publication_date>
+      <news:title>Polícia realiza buscas em sucata no Piauí durante operação contra esquema de receptação de peças automotivas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-com-26-porcoes-de-cocaina.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:24:58-03:00</news:publication_date>
+      <news:title>Homem é preso com 26 porções de cocaína durante operação policial no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-de-61-anos-e-preso-por-embriaguez.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:12:34-03:00</news:publication_date>
+      <news:title>Homem de 61 anos é preso por embriaguez ao volante e falta de habilitação no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/exame-descarta-suspeita-de-mpox-em.html</loc>
     <news:news>
       <news:publication>
