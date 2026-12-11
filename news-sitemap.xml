@@ -254,37 +254,4 @@
       <news:title>Justiça determina demolição de 18 imóveis usados por organização criminosa em Luís Correia</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/icmbio-aplica-multa-de-r-54-milhoes-ao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T09:10:00-03:00</news:publication_date>
-      <news:title>ICMBio aplica multa de R$ 5,4 milhões ao Porto Piauí por poluição com minério de ferro em manguezal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/carretas-com-pas-de-aerogeradores.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T09:02:00-03:00</news:publication_date>
-      <news:title>Carretas com pás de aerogeradores danificam praça durante manobra na BR-343 em Buriti dos Lopes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/prefeitura-abre-selecao-para.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T09:00:00-03:00</news:publication_date>
-      <news:title>Prefeitura abre seleção para professores com salário de R$ 2,5 mil em cidade do Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
