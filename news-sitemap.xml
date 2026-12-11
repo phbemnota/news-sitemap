@@ -298,26 +298,4 @@
       <news:title>Homem é preso suspeito de matar vítima após discussão por chinelos e desodorante em Parnaíba</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/pm-cumpre-mandado-de-prisao-por.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:49:00-03:00</news:publication_date>
-      <news:title>PM cumpre mandado de prisão por condenação de homicídio na zona rural de Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/dois-suspeitos-sao-presos-e-drogas-sao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:47:22-03:00</news:publication_date>
-      <news:title>Dois suspeitos são presos e drogas são apreendidas durante operação policial no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
