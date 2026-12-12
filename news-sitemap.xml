@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/dono-de-aviao-que-caiu-em-cidade-no.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T20:41:13-03:00</news:publication_date>
+      <news:title>Dono de avião que caiu em cidade no Piauí é identificado pela polícia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/acidente-ocorreu-em-angical-do-piaui-as.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T19:52:17-03:00</news:publication_date>
+      <news:title>Acidente ocorreu em Angical do Piauí. As duas vítimas estavam na motocicleta e foram socorridas pelo SAMU.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/concurso-para-professores-oferece-100.html</loc>
     <news:news>
       <news:publication>
