@@ -276,26 +276,4 @@
       <news:title>Homem é preso após polícia encontrar revólver municiado em residência no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/morte-de-detento-no-heda-e-investigada.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T23:02:47-03:00</news:publication_date>
-      <news:title>Morte de detento no HEDA é investigada após suspeita de Mpox em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-suspeito-de-matar-vitima.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T23:02:44-03:00</news:publication_date>
-      <news:title>Homem é preso suspeito de matar vítima após discussão por chinelos e desodorante em Parnaíba</news:title>
-    </news:news>
-  </url>
 </urlset>
