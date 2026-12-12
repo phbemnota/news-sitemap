@@ -2,13 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/centro-educacional-civico-militar.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:59:00-03:00</news:publication_date>
+      <news:title>Centro Educacional Cívico Militar realiza cantata de Natal em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/bueiro-estourado-provoca-mau-cheiro-e.html</loc>
     <news:news>
       <news:publication>
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T12:26:48-03:00</news:publication_date>
+      <news:publication_date>2026-12-12T12:50:00-03:00</news:publication_date>
       <news:title>Bueiro estourado provoca mau cheiro e transtornos a moradores do bairro Pindorama, em Parnaíba</news:title>
     </news:news>
   </url>
@@ -19,19 +30,30 @@
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T11:36:48-03:00</news:publication_date>
+      <news:publication_date>2026-12-12T12:49:00-03:00</news:publication_date>
       <news:title>Moradores de Parnaíba podem usar site gratuito para denunciar cabos baixos ou caídos</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://www.phbemnota.com/2026/12/centro-educacional-civico-militar.html</loc>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-suspeito-de-agredir-idoso.html</loc>
     <news:news>
       <news:publication>
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-12T09:23:50-03:00</news:publication_date>
-      <news:title>Centro Educacional Cívico Militar realiza cantata de Natal em Parnaíba</news:title>
+      <news:publication_date>2026-12-12T12:35:00-03:00</news:publication_date>
+      <news:title>Homem é preso suspeito de agredir idoso dentro de casa no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/adolescente-e-suspeito-de-furtar.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:32:00-03:00</news:publication_date>
+      <news:title>Adolescente é suspeito de furtar equipamentos de obra pública no Piauí</news:title>
     </news:news>
   </url>
   <url>
@@ -65,6 +87,17 @@
       </news:publication>
       <news:publication_date>2026-12-12T07:02:00-03:00</news:publication_date>
       <news:title>Casal é preso suspeito de tráfico de drogas após investigação no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/concurso-para-guarda-municipal-oferece.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00-03:00</news:publication_date>
+      <news:title>Concurso para Guarda Municipal oferece 25 vagas no Ceará</news:title>
     </news:news>
   </url>
   <url>
@@ -252,28 +285,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T13:55:24-03:00</news:publication_date>
       <news:title>Exame descarta suspeita de Mpox em detento que morreu no HEDA, em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/vigilancia-sanitaria-interdita-clinica.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:40:35-03:00</news:publication_date>
-      <news:title>Vigilância Sanitária interdita clínica após morte de mulher que fez preenchimento nos glúteos em Parnaíba; veja orientações</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/hospital-de-parnaiba-abre-inscricoes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:20:19-03:00</news:publication_date>
-      <news:title>Hospital de Parnaíba abre inscrições para nove vagas de residência médica</news:title>
     </news:news>
   </url>
 </urlset>
