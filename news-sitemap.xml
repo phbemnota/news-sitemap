@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/bueiro-estourado-provoca-mau-cheiro-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:26:48-03:00</news:publication_date>
+      <news:title>Bueiro estourado provoca mau cheiro e transtornos a moradores do bairro Pindorama, em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/moradores-de-parnaiba-podem-usar-site.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:36:48-03:00</news:publication_date>
+      <news:title>Moradores de Parnaíba podem usar site gratuito para denunciar cabos baixos ou caídos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/centro-educacional-civico-militar.html</loc>
     <news:news>
       <news:publication>
@@ -252,72 +274,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T13:20:19-03:00</news:publication_date>
       <news:title>Hospital de Parnaíba abre inscrições para nove vagas de residência médica</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/prf-intensifica-fiscalizacao-nas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:12:00-03:00</news:publication_date>
-      <news:title>PRF intensifica fiscalização nas rodovias do Piauí durante a Operação Rodovida 2026/2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-com-81-involucros-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:10:00-03:00</news:publication_date>
-      <news:title>Homem é preso com 81 invólucros de drogas durante ação policial no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/incendio-de-grandes-proporcoes-mobiliza.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:06:00-03:00</news:publication_date>
-      <news:title>Incêndio de grandes proporções mobiliza cerca de 70 bombeiros no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/quatro-suspeitos-de-assaltar-postos-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:04:00-03:00</news:publication_date>
-      <news:title>Quatro suspeitos de assaltar postos de combustíveis são presos no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-apos-policia-encontrar_01301550226.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:03:00-03:00</news:publication_date>
-      <news:title>Polícia apreende pistola com numeração raspada durante operação no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-apos-policia-encontrar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:01:00-03:00</news:publication_date>
-      <news:title>Homem é preso após polícia encontrar revólver municiado em residência no Piauí</news:title>
     </news:news>
   </url>
 </urlset>
