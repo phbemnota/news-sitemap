@@ -188,26 +188,4 @@
       <news:title>Concurso para Guarda Municipal oferece 25 vagas no Ceará</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/aprender-empreender-e-celebrar-alunos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:30:00-03:00</news:publication_date>
-      <news:title>Aprender, empreender e celebrar: alunos do Sesc vivenciam momento especial de confraternização</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/abastecimento-de-agua-tera-parada.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:57:00-03:00</news:publication_date>
-      <news:title>Abastecimento de água terá parada programada em Parnaíba e litoral na terça-feira (15)</news:title>
-    </news:news>
-  </url>
 </urlset>
