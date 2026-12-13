@@ -210,15 +210,4 @@
       <news:title>Abastecimento de água terá parada programada em Parnaíba e litoral na terça-feira (15)</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/76-casais-participam-de-casamento.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:50:00-03:00</news:publication_date>
-      <news:title>76 casais participam de casamento comunitário em Cajueiro da Praia</news:title>
-    </news:news>
-  </url>
 </urlset>
