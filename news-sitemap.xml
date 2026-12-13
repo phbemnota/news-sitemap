@@ -13,6 +13,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.phbemnota.com/2026/12/policial-militar-e-condenado-21-anos-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T20:20:00-03:00</news:publication_date>
+      <news:title>Policial militar é condenado a 21 anos de prisão por homicídio no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/acidente-ocorreu-em-angical-do-piaui-as.html</loc>
     <news:news>
       <news:publication>
@@ -21,6 +32,17 @@
       </news:publication>
       <news:publication_date>2026-12-12T19:52:17-03:00</news:publication_date>
       <news:title>Acidente ocorreu em Angical do Piauí. As duas vítimas estavam na motocicleta e foram socorridas pelo SAMU.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/mppi-acompanha-incineracao-de-drogas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T19:04:00-03:00</news:publication_date>
+      <news:title>MPPI acompanha incineração de drogas apreendidas no interior do Piauí</news:title>
     </news:news>
   </url>
   <url>
@@ -285,28 +307,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T22:10:00-03:00</news:publication_date>
       <news:title>Homem é preso com arma e drogas durante cumprimento de mandado no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-com-26-porcoes-de-cocaina.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:24:58-03:00</news:publication_date>
-      <news:title>Homem é preso com 26 porções de cocaína durante operação policial no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-de-61-anos-e-preso-por-embriaguez.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:12:34-03:00</news:publication_date>
-      <news:title>Homem de 61 anos é preso por embriaguez ao volante e falta de habilitação no Piauí</news:title>
     </news:news>
   </url>
 </urlset>
