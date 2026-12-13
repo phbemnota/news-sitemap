@@ -221,48 +221,4 @@
       <news:title>76 casais participam de casamento comunitário em Cajueiro da Praia</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/mulher-e-presa-com-malas-de-pasta-base.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:35:00-03:00</news:publication_date>
-      <news:title>Mulher é presa com malas de pasta base de cocaína em ônibus que saiu do Rio de Janeiro para o Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/operacao-prende-cinco-pessoas-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:21:00-03:00</news:publication_date>
-      <news:title>Operação prende cinco pessoas e apreende armas e drogas durante investigação de homicídio no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/cinco-homens-sao-conduzidos-delegacia.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:09:00-03:00</news:publication_date>
-      <news:title>Cinco homens são conduzidos à delegacia após abordagem com drogas e arma no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/mulher-investigada-por-roubos-e-presa.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:00:00-03:00</news:publication_date>
-      <news:title>Mulher investigada por roubos é presa durante operação policial no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
