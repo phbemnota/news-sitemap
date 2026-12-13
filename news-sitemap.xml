@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/sesc-centro-educacional-de-parnaiba.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:17:00-03:00</news:publication_date>
+      <news:title>Sesc Centro Educacional de Parnaíba celebra encerramento de projeto literário com apresentações culturais e integração entre famílias</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/jovem-de-23-anos-desaparece-nas-aguas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:16:00-03:00</news:publication_date>
+      <news:title>Corpo de jovem desaparecido no Rio Igaraçu é encontrado em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/agencia-da-caixa-e-alvo-de-tentativa-de.html</loc>
     <news:news>
       <news:publication>
@@ -10,17 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T11:07:45-03:00</news:publication_date>
       <news:title>Agência da Caixa é alvo de tentativa de assalto na madrugada deste domingo em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/sesc-centro-educacional-de-parnaiba.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T22:18:08-03:00</news:publication_date>
-      <news:title>Sesc Centro Educacional de Parnaíba celebra encerramento de projeto literário com apresentações culturais e integração entre famílias</news:title>
     </news:news>
   </url>
   <url>
