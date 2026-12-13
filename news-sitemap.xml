@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/agencia-da-caixa-e-alvo-de-tentativa-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T11:07:45-03:00</news:publication_date>
+      <news:title>Agência da Caixa é alvo de tentativa de assalto na madrugada deste domingo em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/sesc-centro-educacional-de-parnaiba.html</loc>
     <news:news>
       <news:publication>
@@ -241,39 +252,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T13:00:00-03:00</news:publication_date>
       <news:title>Mulher investigada por roubos é presa durante operação policial no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/gta-em-parnaiba-carro-atravessa.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T10:08:03-03:00</news:publication_date>
-      <news:title>“GTA em Parnaíba”: carro atravessa canteiro central da Pinheiro Machado e acessa rua paralela</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-por-trafico-de-drogas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T10:07:59-03:00</news:publication_date>
-      <news:title>Homem é preso por tráfico de drogas durante operação em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/aeronave-e-encontrada-em-meio-vegetacao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T10:07:53-03:00</news:publication_date>
-      <news:title>Aeronave é encontrada em meio à vegetação após possível pouso forçado no Piauí</news:title>
     </news:news>
   </url>
 </urlset>
