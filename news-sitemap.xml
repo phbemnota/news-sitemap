@@ -2,25 +2,36 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.phbemnota.com/2026/12/duas-criancas-sao-encaminhadas-para.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T20:00:37-03:00</news:publication_date>
-      <news:title>Duas crianças são encaminhadas para abrigo após ação policial em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.phbemnota.com/2026/12/motociclista-fica-ferido-em-acidente-e.html</loc>
     <news:news>
       <news:publication>
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-13T19:43:28-03:00</news:publication_date>
+      <news:publication_date>2026-12-14T09:00:00-03:00</news:publication_date>
       <news:title>PRF apreende cerca de 4 kg de maconha após encontrar motociclista acidentado em Luís Correia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/duas-criancas-sao-encaminhadas-para.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:00:00-03:00</news:publication_date>
+      <news:title>Duas crianças são encaminhadas para abrigo após ação policial em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-suspeito-de-agredir-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:00-03:00</news:publication_date>
+      <news:title>Homem é preso suspeito de agredir e ameaçar companheira em Ilha Grande do Piauí</news:title>
     </news:news>
   </url>
   <url>
