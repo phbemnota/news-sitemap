@@ -243,37 +243,4 @@
       <news:title>Policial militar é condenado a 21 anos de prisão por homicídio no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/acidente-ocorreu-em-angical-do-piaui-as.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T19:52:17-03:00</news:publication_date>
-      <news:title>Acidente ocorreu em Angical do Piauí. As duas vítimas estavam na motocicleta e foram socorridas pelo SAMU.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/mppi-acompanha-incineracao-de-drogas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T19:04:00-03:00</news:publication_date>
-      <news:title>MPPI acompanha incineração de drogas apreendidas no interior do Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/concurso-para-professores-oferece-100.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:55:51-03:00</news:publication_date>
-      <news:title>Concurso para professores oferece 100 vagas e cadastro de reserva no Maranhão</news:title>
-    </news:news>
-  </url>
 </urlset>
