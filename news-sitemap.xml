@@ -2,14 +2,58 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/tarde-de-vivencia-do-tspi-encerra.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:20:00-03:00</news:publication_date>
+      <news:title>Tarde de vivência do TSPI encerra programação de 2026 com atividades de saúde, espiritualidade e integração</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/situacao-de-esgotos-estourados-piora-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:10:00-03:00</news:publication_date>
+      <news:title>Situação de esgotos estourados piora e moradores enfrentam mau cheiro em ruas do bairro Pindorama, em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/parnaibano-em-situacao-de-rua-emociona.html</loc>
     <news:news>
       <news:publication>
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T13:50:00-03:00</news:publication_date>
+      <news:publication_date>2026-12-14T14:31:00-03:00</news:publication_date>
       <news:title>Parnaibano em situação de rua emociona internautas após aparecer em vídeo de humorista em Fortaleza</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/prf-apreende-r-214-mil-drogas-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T14:02:00-03:00</news:publication_date>
+      <news:title>PRF apreende R$ 214 mil, drogas e recupera veículos durante operação no litoral do Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/uespi-abre-selecao-para-auxilio-moradia.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T14:00:00-03:00</news:publication_date>
+      <news:title>UESPI abre seleção para auxílio-moradia com vagas e bolsas de R$ 300 em Parnaíba</news:title>
     </news:news>
   </url>
   <url>
@@ -32,6 +76,17 @@
       </news:publication>
       <news:publication_date>2026-12-14T13:03:00-03:00</news:publication_date>
       <news:title>Homem é preso com porções de maconha e suspeita de tráfico no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/colisao-entre-carros-deixa-jovem-ferido.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:00:00-03:00</news:publication_date>
+      <news:title>Colisão entre carros deixa jovem ferido na BR-316, no Piauí</news:title>
     </news:news>
   </url>
   <url>
