@@ -221,26 +221,4 @@
       <news:title>Moradores de Parnaíba podem usar site gratuito para denunciar cabos baixos ou caídos</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-suspeito-de-agredir-idoso.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:35:00-03:00</news:publication_date>
-      <news:title>Homem é preso suspeito de agredir idoso dentro de casa no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/adolescente-e-suspeito-de-furtar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:32:00-03:00</news:publication_date>
-      <news:title>Adolescente é suspeito de furtar equipamentos de obra pública no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
