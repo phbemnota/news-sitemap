@@ -232,48 +232,4 @@
       <news:title>Adolescente é suspeito de furtar equipamentos de obra pública no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/cinco-homens-sao-presos-suspeitos-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:20:00-03:00</news:publication_date>
-      <news:title>Cinco homens são presos suspeitos de tráfico de drogas e lavagem de dinheiro no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-por-descumprir-medidas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:05:00-03:00</news:publication_date>
-      <news:title>Homem é preso por descumprir medidas protetivas contra mulher no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/casal-e-preso-suspeito-de-trafico-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:02:00-03:00</news:publication_date>
-      <news:title>Casal é preso suspeito de tráfico de drogas após investigação no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/concurso-para-guarda-municipal-oferece.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00-03:00</news:publication_date>
-      <news:title>Concurso para Guarda Municipal oferece 25 vagas no Ceará</news:title>
-    </news:news>
-  </url>
 </urlset>
