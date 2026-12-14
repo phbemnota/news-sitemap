@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/parnaibano-em-situacao-de-rua-emociona.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:50:00-03:00</news:publication_date>
+      <news:title>Parnaibano em situação de rua emociona internautas após aparecer em vídeo de humorista em Fortaleza</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-com-pistola-e-papelotes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:10:00-03:00</news:publication_date>
+      <news:title>Homem é preso com pistola e papelotes de cocaína em bar no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-com-porcoes-de-maconha-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:03:00-03:00</news:publication_date>
+      <news:title>Homem é preso com porções de maconha e suspeita de tráfico no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/motociclista-fica-ferido-em-acidente-e.html</loc>
     <news:news>
       <news:publication>
@@ -186,39 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T18:55:51-03:00</news:publication_date>
       <news:title>Concurso para professores oferece 100 vagas e cadastro de reserva no Maranhão</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/centro-educacional-civico-militar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:59:00-03:00</news:publication_date>
-      <news:title>Centro Educacional Cívico Militar realiza cantata de Natal em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/bueiro-estourado-provoca-mau-cheiro-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:50:00-03:00</news:publication_date>
-      <news:title>Bueiro estourado provoca mau cheiro e transtornos a moradores do bairro Pindorama, em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/moradores-de-parnaiba-podem-usar-site.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:49:00-03:00</news:publication_date>
-      <news:title>Moradores de Parnaíba podem usar site gratuito para denunciar cabos baixos ou caídos</news:title>
     </news:news>
   </url>
 </urlset>
