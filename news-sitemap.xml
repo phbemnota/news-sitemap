@@ -24,6 +24,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-desobedece-ordem-de-parada.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:22:00-03:00</news:publication_date>
+      <news:title>Homem desobedece ordem de parada, atropela policial militar e acaba conduzido à Central de Flagrantes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/simpiaui-2027-preve-3530-oportunidades.html</loc>
     <news:news>
       <news:publication>
@@ -252,39 +263,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T18:11:33-03:00</news:publication_date>
       <news:title>Mulher é presa suspeita de tráfico de drogas e criança de 11 meses é encontrada sozinha no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/sesc-centro-educacional-de-parnaiba.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T11:17:00-03:00</news:publication_date>
-      <news:title>Sesc Centro Educacional de Parnaíba celebra encerramento de projeto literário com apresentações culturais e integração entre famílias</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/jovem-de-23-anos-desaparece-nas-aguas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T11:16:00-03:00</news:publication_date>
-      <news:title>Corpo de jovem desaparecido no Rio Igaraçu é encontrado em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/agencia-da-caixa-e-alvo-de-tentativa-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T11:07:45-03:00</news:publication_date>
-      <news:title>Agência da Caixa é alvo de tentativa de assalto na madrugada deste domingo em Parnaíba</news:title>
     </news:news>
   </url>
 </urlset>
