@@ -2,14 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/votacao-da-taxa-do-lixo-e-adiada-em.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:33:57-03:00</news:publication_date>
+      <news:title>Votação da taxa do lixo é adiada em Parnaíba por falta de documentos da Prefeitura</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/desligamento-de-agua-pode-deixar-quatro.html</loc>
     <news:news>
       <news:publication>
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T15:47:07-03:00</news:publication_date>
+      <news:publication_date>2026-12-15T16:12:00-03:00</news:publication_date>
       <news:title>Desligamento de água pode deixar quatro cidades do litoral até 48 horas sem abastecimento normal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/pai-e-filha-sao-presos-suspeitos-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:10:00-03:00</news:publication_date>
+      <news:title>Pai e filha são presos suspeitos de tráfico de drogas em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/prf-apreende-motocicleta-com-sinais-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:40:00-03:00</news:publication_date>
+      <news:title>PRF apreende motocicleta com sinais de adulteração na BR-343, em Parnaíba</news:title>
     </news:news>
   </url>
   <url>
@@ -20,7 +53,7 @@
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-15T15:37:43-03:00</news:publication_date>
-      <news:title>Homem é conduzido após ser flagrado agredindo cão com tijolo no Piauí</news:title>
+      <news:title>Cão agredido com tijolo morre após caso de maus-tratos no Piauí</news:title>
     </news:news>
   </url>
   <url>
