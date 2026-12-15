@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-com-mandado-por-trafico-de-drogas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T23:46:13-03:00</news:publication_date>
+      <news:title>Homem com mandado por tráfico de drogas e furto é preso no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/adolescente-de-17-anos-e-apreendido-por.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T23:24:03-03:00</news:publication_date>
+      <news:title>Adolescente de 17 anos é apreendido por envolvimento em roubo de SW4 no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/tarde-de-vivencia-do-tspi-encerra.html</loc>
     <news:news>
       <news:publication>
