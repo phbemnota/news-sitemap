@@ -287,15 +287,4 @@
       <news:title>Homem é preso suspeito de agredir e ameaçar companheira em Ilha Grande do Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/concurso-de-luzilandia-preve-160-vagas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T19:15:18-03:00</news:publication_date>
-      <news:title>Concurso de Luzilândia prevê 160 vagas em seleção integrada de prefeituras do Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
