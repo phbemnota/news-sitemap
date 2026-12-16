@@ -298,37 +298,4 @@
       <news:title>UESPI abre seleção para auxílio-moradia com vagas e bolsas de R$ 300 em Parnaíba</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-com-pistola-e-papelotes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:10:00-03:00</news:publication_date>
-      <news:title>Homem é preso com pistola e papelotes de cocaína em bar no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-com-porcoes-de-maconha-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:03:00-03:00</news:publication_date>
-      <news:title>Homem é preso com porções de maconha e suspeita de tráfico no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/colisao-entre-carros-deixa-jovem-ferido.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:00:00-03:00</news:publication_date>
-      <news:title>Colisão entre carros deixa jovem ferido na BR-316, no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
