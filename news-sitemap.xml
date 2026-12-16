@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/operacao-policial-prende-quatro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:05:00-03:00</news:publication_date>
+      <news:title>Operação policial prende quatro suspeitos de tráfico de drogas e cumpre sete mandados no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/incendio-em-terreno-baldio-proximo.html</loc>
     <news:news>
       <news:publication>
@@ -274,28 +285,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T14:31:00-03:00</news:publication_date>
       <news:title>Parnaibano em situação de rua emociona internautas após aparecer em vídeo de humorista em Fortaleza</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/prf-apreende-r-214-mil-drogas-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:02:00-03:00</news:publication_date>
-      <news:title>PRF apreende R$ 214 mil, drogas e recupera veículos durante operação no litoral do Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/uespi-abre-selecao-para-auxilio-moradia.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:00:00-03:00</news:publication_date>
-      <news:title>UESPI abre seleção para auxílio-moradia com vagas e bolsas de R$ 300 em Parnaíba</news:title>
     </news:news>
   </url>
 </urlset>
