@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/incendio-em-terreno-baldio-proximo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:11:00-03:00</news:publication_date>
+      <news:title>Incêndio em terreno baldio próximo a residências mobiliza Bombeiros em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/jovem-e-preso-suspeito-de-trafico-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:10:00-03:00</news:publication_date>
+      <news:title>Jovem é preso suspeito de tráfico de drogas após denúncia em Cocal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/ifpi-homologa-resultado-de-concurso-com.html</loc>
     <news:news>
       <news:publication>
@@ -10,6 +32,28 @@
       </news:publication>
       <news:publication_date>2026-12-16T08:06:44-03:00</news:publication_date>
       <news:title>IFPI homologa resultado de concurso com 52 vagas e salários de até R$ 6,4 mil</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/botijao-de-gas-tera-aumento-no-piaui-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:01:00-03:00</news:publication_date>
+      <news:title>Botijão de gás terá aumento no Piauí e preço pode chegar a R$ 140</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/senado-aprova-projeto-que-permite-lojas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:00:00-03:00</news:publication_date>
+      <news:title>Senado aprova projeto que permite lojas divulgar imagens de pessoas flagradas furtando</news:title>
     </news:news>
   </url>
   <url>
@@ -32,28 +76,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T00:03:00-03:00</news:publication_date>
       <news:title>Duas pessoas ficam presas às ferragens após caminhão tombar na PI-141, no Sul do Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/botijao-de-gas-tera-aumento-no-piaui-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:01:00-03:00</news:publication_date>
-      <news:title>Botijão de gás terá aumento no Piauí e preço pode chegar a R$ 140</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/senado-aprova-projeto-que-permite-lojas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:00:00-03:00</news:publication_date>
-      <news:title>Senado aprova projeto que permite lojas divulgar imagens de pessoas flagradas furtando</news:title>
     </news:news>
   </url>
   <url>
@@ -307,17 +329,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T13:00:00-03:00</news:publication_date>
       <news:title>Colisão entre carros deixa jovem ferido na BR-316, no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/motociclista-fica-ferido-em-acidente-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:00:00-03:00</news:publication_date>
-      <news:title>PRF apreende cerca de 4 kg de maconha após encontrar motociclista acidentado em Luís Correia</news:title>
     </news:news>
   </url>
 </urlset>
