@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-suspeito-de-tentar-matar.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:10:00-03:00</news:publication_date>
+      <news:title>Homem é preso suspeito de tentar matar policial durante operação no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/operacao-policial-prende-quatro.html</loc>
     <news:news>
       <news:publication>
@@ -10,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-16T13:05:00-03:00</news:publication_date>
       <news:title>Operação policial prende quatro suspeitos de tráfico de drogas e cumpre sete mandados no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-com-87-porcoes-de-drogas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:03:00-03:00</news:publication_date>
+      <news:title>Homem é preso com 87 porções de drogas durante operação policial no Piauí</news:title>
     </news:news>
   </url>
   <url>
@@ -274,17 +296,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T16:20:00-03:00</news:publication_date>
       <news:title>Situação de esgotos estourados piora e moradores enfrentam mau cheiro em ruas do bairro Pindorama, em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/parnaibano-em-situacao-de-rua-emociona.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:31:00-03:00</news:publication_date>
-      <news:title>Parnaibano em situação de rua emociona internautas após aparecer em vídeo de humorista em Fortaleza</news:title>
     </news:news>
   </url>
 </urlset>
