@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/xxvii-mostra-de-danca-classica-do-sesc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:40:00-03:00</news:publication_date>
+      <news:title>XXVII Mostra de Dança Clássica do Sesc reúne apresentações das turmas de ballet em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/moradores-denunciam-esgoto-ceu-aberto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:10:00-03:00</news:publication_date>
+      <news:title>Moradores denunciam esgoto a céu aberto há mais de três meses em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/corpo-de-bombeiros-prepara-reforco-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:05:00-03:00</news:publication_date>
+      <news:title>Corpo de Bombeiros prepara reforço de 32 militares para atender praias do litoral do Piauí nas férias</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/piaui-confirma-17-casos-de-mpox-em-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:00-03:00</news:publication_date>
+      <news:title>Piauí confirma 17 casos de Mpox em 2026; Parnaíba aparece com dois registros</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/homem-e-preso-suspeito-de-tentar-matar.html</loc>
     <news:news>
       <news:publication>
@@ -9,7 +53,7 @@
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-16T13:10:00-03:00</news:publication_date>
-      <news:title>Homem é preso suspeito de tentar matar policial durante operação no Piauí</news:title>
+      <news:title>Homem suspeito de tentativa de homicídio contra policial é preso por roubo no Piauí</news:title>
     </news:news>
   </url>
   <url>
@@ -274,28 +318,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T23:24:03-03:00</news:publication_date>
       <news:title>Adolescente de 17 anos é apreendido por envolvimento em roubo de SW4 no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/tarde-de-vivencia-do-tspi-encerra.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:22:00-03:00</news:publication_date>
-      <news:title>Tarde de vivência do TSPI encerra programação de 2026 com atividades de saúde, espiritualidade e integração</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/situacao-de-esgotos-estourados-piora-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:20:00-03:00</news:publication_date>
-      <news:title>Situação de esgotos estourados piora e moradores enfrentam mau cheiro em ruas do bairro Pindorama, em Parnaíba</news:title>
     </news:news>
   </url>
 </urlset>
