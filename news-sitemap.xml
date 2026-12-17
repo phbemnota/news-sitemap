@@ -298,15 +298,4 @@
       <news:title>Operação prende sete pessoas e apreende drogas e munições no interior do Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-com-mandado-por-trafico-de-drogas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:46:13-03:00</news:publication_date>
-      <news:title>Homem com mandado por tráfico de drogas e furto é preso no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
