@@ -320,26 +320,4 @@
       <news:title>Motociclista morre após colisão com caminhão na BR-407, no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/suspeito-de-dar-apoio-logistico.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:03:13-03:00</news:publication_date>
-      <news:title>Suspeito de dar apoio logístico a homicídio é preso no interior do Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/dois-suspeitos-de-homicidio-sao-presos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:47:23-03:00</news:publication_date>
-      <news:title>Dois suspeitos de homicídio são presos em hotel menos de 24 horas após crime no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
