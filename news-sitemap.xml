@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/mppi-aciona-justica-para-ampliar.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T10:41:24-03:00</news:publication_date>
+      <news:title>MPPI aciona Justiça para ampliar concurso público de Campo Maior e questiona excesso de vagas temporárias</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/operacao-cerco-fechado-registra-104.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T10:26:31-03:00</news:publication_date>
+      <news:title>Operação Cerco Fechado registra 104 prisões e apreensão de 23 armas no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/policia-apreende-duas-armas-e-drogas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T10:17:18-03:00</news:publication_date>
+      <news:title>Polícia apreende duas armas e drogas durante ação no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-no-piaui-apos-condenacao.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T10:05:57-03:00</news:publication_date>
+      <news:title>Homem é preso no Piauí após condenação a mais de 27 anos por estupro de vulnerável</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/xxvii-mostra-de-danca-classica-do-sesc.html</loc>
     <news:news>
       <news:publication>
@@ -241,17 +285,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T14:47:23-03:00</news:publication_date>
       <news:title>Dois suspeitos de homicídio são presos em hotel menos de 24 horas após crime no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/taxa-do-lixo-nao-foi-cancelada-em.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:30:00-03:00</news:publication_date>
-      <news:title>Taxa do lixo não foi cancelada em Parnaíba e poderá ser cobrada a partir de 2029</news:title>
     </news:news>
   </url>
 </urlset>
