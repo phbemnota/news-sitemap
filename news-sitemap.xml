@@ -265,37 +265,4 @@
       <news:title>Prefeitura propõe ampliar carga horária e incluir novas atividades nas escolas municipais de Parnaíba</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-desobedece-ordem-de-parada.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T08:22:00-03:00</news:publication_date>
-      <news:title>Homem desobedece ordem de parada, atropela policial militar e acaba conduzido à Central de Flagrantes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/simpiaui-2027-preve-3530-oportunidades.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T08:20:00-03:00</news:publication_date>
-      <news:title>SimPIAUÍ 2027 prevê 3.530 oportunidades em concursos de 30 municípios do Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/operacao-prende-sete-pessoas-e-apreende.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T07:30:00-03:00</news:publication_date>
-      <news:title>Operação prende sete pessoas e apreende drogas e munições no interior do Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
