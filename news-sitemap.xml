@@ -320,37 +320,4 @@
       <news:title>Piauí confirma 17 casos de Mpox em 2026; Parnaíba aparece com dois registros</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-suspeito-de-tentar-matar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:10:00-03:00</news:publication_date>
-      <news:title>Polícia prende homem com mandado por roubo e suspeita de tentativa de homicídio contra policial no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/operacao-policial-prende-quatro.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:05:00-03:00</news:publication_date>
-      <news:title>Operação policial prende quatro suspeitos de tráfico de drogas e cumpre sete mandados no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-com-87-porcoes-de-drogas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:03:00-03:00</news:publication_date>
-      <news:title>Homem é preso com 87 porções de drogas durante operação policial no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
