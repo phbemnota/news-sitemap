@@ -331,26 +331,4 @@
       <news:title>Senado aprova projeto que permite lojas divulgar imagens de pessoas flagradas furtando</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/idoso-de-70-anos-e-preso-apos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:04:00-03:00</news:publication_date>
-      <news:title>Idoso de 70 anos é preso após condenação por estupro de vulnerável no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/duas-pessoas-ficam-presas-as-ferragens.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:03:00-03:00</news:publication_date>
-      <news:title>Duas pessoas ficam presas às ferragens após caminhão tombar na PI-141, no Sul do Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
