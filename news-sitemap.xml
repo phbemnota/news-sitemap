@@ -287,37 +287,4 @@
       <news:title>XXVII Mostra de Dança Clássica do Sesc reúne apresentações das turmas de ballet em Parnaíba</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/moradores-denunciam-esgoto-ceu-aberto.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:10:00-03:00</news:publication_date>
-      <news:title>Moradores denunciam esgoto a céu aberto há mais de três meses em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/corpo-de-bombeiros-prepara-reforco-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:05:00-03:00</news:publication_date>
-      <news:title>Corpo de Bombeiros prepara reforço de 32 militares para atender praias do litoral do Piauí nas férias</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/piaui-confirma-17-casos-de-mpox-em-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:00:00-03:00</news:publication_date>
-      <news:title>Piauí confirma 17 casos de Mpox em 2026; Parnaíba aparece com dois registros</news:title>
-    </news:news>
-  </url>
 </urlset>
