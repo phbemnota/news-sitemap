@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/iv-regata-de-canoas-movimenta.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:38:47-03:00</news:publication_date>
+      <news:title>IV Regata de Canoas movimenta a comunidade da Pedra do Sal neste fim de semana</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/gasolina-registra-queda-de-preco-em.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:10:00-03:00</news:publication_date>
+      <news:title>Gasolina registra queda de preço em Parnaíba e média chega a R$ 6,08, aponta levantamento da ANP</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/pm-apreende-tres-pistolas-e-drogas.html</loc>
     <news:news>
       <news:publication>
@@ -340,50 +362,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T10:29:00-03:00</news:publication_date>
       <news:title>Motociclista fica ferido após colidir com cavalo solto na região da Beira Rio, em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/mppi-aciona-justica-para-ampliar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T10:27:00-03:00</news:publication_date>
-      <news:title>MPPI aciona Justiça para ampliar concurso público de Campo Maior e questiona excesso de vagas temporárias</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/operacao-cerco-fechado-registra-104.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T10:26:31-03:00</news:publication_date>
-      <news:title>Operação Cerco Fechado registra 104 prisões e apreensão de 23 armas no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/policia-apreende-duas-armas-e-drogas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T10:17:18-03:00</news:publication_date>
-      <news:title>Polícia apreende duas armas e drogas durante ação no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-no-piaui-apos-condenacao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T10:05:57-03:00</news:publication_date>
-      <news:title>Homem é preso no Piauí após condenação a mais de 27 anos por estupro de vulnerável</news:title>
     </news:news>
   </url>
 </urlset>
