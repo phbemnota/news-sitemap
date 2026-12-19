@@ -276,37 +276,4 @@
       <news:title>Polícia Civil prende suspeito de aplicar golpes na venda de veículos pelo Facebook em Parnaíba</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/aguas-do-piaui-envia-nota-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T16:10:00-03:00</news:publication_date>
-      <news:title>Águas do Piauí envia nota de esclarecimento sobre extravasamento de esgoto no bairro São Judas Tadeu, em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-suspeito-de-agredir_0759427914.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T16:05:00-03:00</news:publication_date>
-      <news:title>Homem é preso suspeito de agredir a própria prima no bairro São Benedito, em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/policia-civil-cumpre-mandado-de-prisao_01417977132.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T16:00:00-03:00</news:publication_date>
-      <news:title>Polícia Civil cumpre mandado de prisão por dívida de pensão alimentícia em Parnaíba</news:title>
-    </news:news>
-  </url>
 </urlset>
