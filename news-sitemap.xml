@@ -309,37 +309,4 @@
       <news:title>Polícia Civil cumpre mandado de prisão por dívida de pensão alimentícia em Parnaíba</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/policia-prende-quatro-suspeitos-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T15:16:00-03:00</news:publication_date>
-      <news:title>Polícia prende quatro suspeitos de participação em duplo homicídio menos de uma hora após crime no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-condenado-por-homicidio-e-preso.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T15:01:00-03:00</news:publication_date>
-      <news:title>Homem condenado por homicídio é preso em ônibus durante abordagem no Sul do Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/tres-pessoas-sao-conduzidas-por.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T15:00:00-03:00</news:publication_date>
-      <news:title>Três pessoas são conduzidas por suspeita de receptação de celulares roubados na capital do Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
