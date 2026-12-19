@@ -2,14 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/sete-pessoas-sao-conduzidas-apos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:12:27-03:00</news:publication_date>
+      <news:title>Sete pessoas são conduzidas após suspeita de envolvimento em furtos de fios e transformadores no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/motociclista-de-24-anos-morre-apos.html</loc>
     <news:news>
       <news:publication>
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18T23:09:32-03:00</news:publication_date>
+      <news:publication_date>2026-12-19T07:03:00-03:00</news:publication_date>
       <news:title>Motociclista de 24 anos morre após colisão frontal com caminhão na BR-343, no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/mulher-suspeita-de-aplicar-golpes-com.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:02:00-03:00</news:publication_date>
+      <news:title>Mulher suspeita de aplicar golpes com consórcios é presa após meses foragida no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/procon-apreende-150-botijoes-de-gas-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T07:00:00-03:00</news:publication_date>
+      <news:title>Procon apreende 150 botijões de gás e identifica irregularidades em postos de combustíveis no Piauí</news:title>
     </news:news>
   </url>
   <url>
