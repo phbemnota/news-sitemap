@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/reporter-tem-celular-furtado-durante.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T16:44:54-03:00</news:publication_date>
+      <news:title>Repórter tem celular furtado durante entrada ao vivo no Rio e suspeito mostra o rosto na transmissão</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/iv-regata-de-canoas-movimenta.html</loc>
     <news:news>
       <news:publication>
@@ -252,28 +263,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T07:11:00-03:00</news:publication_date>
       <news:title>Operação policial conduz 13 pessoas e apreende sete armas de fogo no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/estudantes-celebram-conclusao-de-etapa.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T16:50:00-03:00</news:publication_date>
-      <news:title>Estudantes celebram conclusão de etapa escolar com apresentações literárias em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/policia-civil-prende-suspeito-de_0279065565.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T16:30:00-03:00</news:publication_date>
-      <news:title>Polícia Civil prende suspeito de aplicar golpes na venda de veículos pelo Facebook em Parnaíba</news:title>
     </news:news>
   </url>
 </urlset>
