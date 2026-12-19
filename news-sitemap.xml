@@ -8,8 +8,30 @@
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-19T09:38:47-03:00</news:publication_date>
+      <news:publication_date>2026-12-19T11:02:00-03:00</news:publication_date>
       <news:title>IV Regata de Canoas movimenta a comunidade da Pedra do Sal neste fim de semana</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/operacao-contra-o-trafico-prende-tres.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T11:00:00-03:00</news:publication_date>
+      <news:title>Operação contra o tráfico prende três pessoas e apreende adolescente em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/capitao-aposentado-da-pm-e-preso.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T10:41:57-03:00</news:publication_date>
+      <news:title>Capitão aposentado da PM é preso preventivamente por suspeita de estupro de vulnerável em Parnaíba</news:title>
     </news:news>
   </url>
   <url>
@@ -21,6 +43,17 @@
       </news:publication>
       <news:publication_date>2026-12-19T09:10:00-03:00</news:publication_date>
       <news:title>Gasolina registra queda de preço em Parnaíba e média chega a R$ 6,08, aponta levantamento da ANP</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/mpox-sobe-para-25-casos-no-piaui-com.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:09:00-03:00</news:publication_date>
+      <news:title>Mpox sobe para 25 casos no Piauí, com dois registros em Parnaíba</news:title>
     </news:news>
   </url>
   <url>
@@ -318,50 +351,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T12:03:00-03:00</news:publication_date>
       <news:title>Bombeiros alertam comerciantes sobre riscos de incêndio em depósitos e estabelecimentos no fim de ano</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/mostra-de-danca-popular-do-sesc-reune.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:12:00-03:00</news:publication_date>
-      <news:title>Mostra de Dança Popular do Sesc reúne alunos e emociona público em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/ufdpar-recebe-conceito-4-na-avaliacao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:00:00-03:00</news:publication_date>
-      <news:title>UFDPar recebe conceito 4 na avaliação nacional dos cursos de Medicina</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/tcu-arquiva-denuncia-sobre-coren-pi-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T10:45:00-03:00</news:publication_date>
-      <news:title>TCU arquiva denúncia sobre Coren-PI e Cress-PI envolvendo interdição do Samu de Luís Correia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/motociclista-fica-ferido-apos-colidir.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T10:29:00-03:00</news:publication_date>
-      <news:title>Motociclista fica ferido após colidir com cavalo solto na região da Beira Rio, em Parnaíba</news:title>
     </news:news>
   </url>
 </urlset>
