@@ -331,15 +331,4 @@
       <news:title>Homem é preso no Piauí após condenação a mais de 27 anos por estupro de vulnerável</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/viatura-da-pmpi-capota-e-cai-em-grotao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T07:00:00-03:00</news:publication_date>
-      <news:title>Viatura da PM/PI capota e cai em grotão; dois policiais ficam feridos</news:title>
-    </news:news>
-  </url>
 </urlset>
