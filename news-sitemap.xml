@@ -342,15 +342,4 @@
       <news:title>Três pessoas são conduzidas por suspeita de receptação de celulares roubados na capital do Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/bombeiros-alertam-comerciantes-sobre.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:03:00-03:00</news:publication_date>
-      <news:title>Bombeiros alertam comerciantes sobre riscos de incêndio em depósitos e estabelecimentos no fim de ano</news:title>
-    </news:news>
-  </url>
 </urlset>
