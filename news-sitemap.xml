@@ -243,37 +243,4 @@
       <news:title>Presidente da Câmara, Daniel Jackson explica discussão sobre a taxa do lixo e confirma votação nesta sexta-feira (18) em Parnaíba</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/bombeiros-resgatam-cachorro-que-caiu-em.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:02:00-03:00</news:publication_date>
-      <news:title>Bombeiros resgatam cachorro que caiu em poço de 25 metros em Luís Correia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/rocam-recupera-motocicleta-furtada.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:54:28-03:00</news:publication_date>
-      <news:title>ROCAM recupera motocicleta furtada menos de 24 horas após o crime</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/dnit-conclui-recuperacao-de-duas-pontes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:50:00-03:00</news:publication_date>
-      <news:title>DNIT conclui recuperação de duas pontes na BR-402 no litoral do Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
