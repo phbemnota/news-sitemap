@@ -276,26 +276,4 @@
       <news:title>DNIT conclui recuperação de duas pontes na BR-402 no litoral do Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/operacao-prende-232-pessoas-e-cumpre.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:07:00-03:00</news:publication_date>
-      <news:title>Operação prende 232 pessoas e cumpre mandados em 52 municípios do Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/policia-prende-tres-suspeitos-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00-03:00</news:publication_date>
-      <news:title>Polícia prende três suspeitos de homicídio e ocultação de cadáver no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
