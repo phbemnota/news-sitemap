@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-suspeito-de-transportar.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T20:52:50-03:00</news:publication_date>
+      <news:title>Homem é preso suspeito de transportar drogas durante fiscalização de trânsito no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/salario-minimo-sobe-para-r-1743-em.html</loc>
     <news:news>
       <news:publication>
