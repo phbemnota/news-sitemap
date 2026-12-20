@@ -188,26 +188,4 @@
       <news:title>Procon apreende 150 botijões de gás e identifica irregularidades em postos de combustíveis no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/campanha-natal-sem-fome-do-sesc-mesa.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:50:00-03:00</news:publication_date>
-      <news:title>Campanha Natal Sem Fome, do Sesc Mesa Brasil, ultrapassa meta e arrecada mais de 9,3 toneladas de alimentos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/camara-aprova-projeto-da-taxa-do-lixo.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:30:00-03:00</news:publication_date>
-      <news:title>Câmara aprova projeto da taxa do lixo com emenda e cobrança só volta a ser discutida daqui a 10 anos</news:title>
-    </news:news>
-  </url>
 </urlset>
