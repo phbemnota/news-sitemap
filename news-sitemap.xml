@@ -177,26 +177,4 @@
       <news:title>Repórter tem celular furtado durante entrada ao vivo no Rio e suspeito mostra o rosto na transmissão</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/iv-regata-de-canoas-movimenta.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T11:02:00-03:00</news:publication_date>
-      <news:title>IV Regata de Canoas movimenta a comunidade da Pedra do Sal neste fim de semana</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/operacao-contra-o-trafico-prende-tres.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T11:00:00-03:00</news:publication_date>
-      <news:title>Operação contra o tráfico prende três pessoas e apreende adolescente em Parnaíba</news:title>
-    </news:news>
-  </url>
 </urlset>
