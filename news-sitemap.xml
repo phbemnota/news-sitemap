@@ -188,26 +188,4 @@
       <news:title>PM apreende três pistolas e drogas durante investigação de tentativa de homicídio no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/sete-pessoas-sao-conduzidas-apos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:12:27-03:00</news:publication_date>
-      <news:title>Sete pessoas são conduzidas após suspeita de envolvimento em furtos de fios e transformadores no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/operacao-contra-o-trafico-termina-com.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:00:00-03:00</news:publication_date>
-      <news:title>Operação contra o tráfico termina com cinco presos e apreensão de arma no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
