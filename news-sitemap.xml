@@ -221,26 +221,4 @@
       <news:title>Homem é preso suspeito de transportar drogas durante fiscalização de trânsito no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/mulher-e-assassinada-facadas-por.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T20:15:00-03:00</news:publication_date>
-      <news:title>Mulher é assassinada a facadas por companheiro com bebê no colo em cidade do Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/ossada-humana-e-encontrada-em-area-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T20:10:00-03:00</news:publication_date>
-      <news:title>Ossada humana é encontrada em área de mata no interior do Piauí; Polícia Civil investiga</news:title>
-    </news:news>
-  </url>
 </urlset>
