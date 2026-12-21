@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/mpf-investiga-possivel-uso-irregular-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:30:00-03:00</news:publication_date>
+      <news:title>MPF investiga possível uso irregular de recursos do Fundeb em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/recesso-do-forum-de-parnaiba-altera.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:22:00-03:00</news:publication_date>
+      <news:title>Recesso do Fórum de Parnaíba altera local das audiências de custódia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/operacao-apreende-35-toneladas-de-skunk.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T09:10:00-03:00</news:publication_date>
+      <news:title>Operação apreende 3,5 toneladas de skunk avaliadas em R$ 140 milhões no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/homem-e-preso-com-sete-tabletes-de.html</loc>
     <news:news>
       <news:publication>
@@ -54,6 +87,17 @@
       </news:publication>
       <news:publication_date>2026-12-20T17:00:00-03:00</news:publication_date>
       <news:title>Polícia apreende drogas e duas televisões durante ação no Piauí; suspeitos fugiram</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/inss-de-dezembro-comeca-terca-22-so.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:13:00-03:00</news:publication_date>
+      <news:title>INSS de dezembro começa terça (22); só finais 1 e 2 recebem antes do Natal</news:title>
     </news:news>
   </url>
   <url>
@@ -153,39 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T10:41:57-03:00</news:publication_date>
       <news:title>Capitão aposentado da PM é preso preventivamente por suspeita de estupro de vulnerável em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/gasolina-registra-queda-de-preco-em.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T09:10:00-03:00</news:publication_date>
-      <news:title>Gasolina registra queda de preço em Parnaíba e média chega a R$ 6,08, aponta levantamento da ANP</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/mpox-sobe-para-25-casos-no-piaui-com.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T09:09:00-03:00</news:publication_date>
-      <news:title>Mpox sobe para 25 casos no Piauí, com dois registros em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/pm-apreende-tres-pistolas-e-drogas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:41:12-03:00</news:publication_date>
-      <news:title>PM apreende três pistolas e drogas durante investigação de tentativa de homicídio no Piauí</news:title>
     </news:news>
   </url>
 </urlset>
