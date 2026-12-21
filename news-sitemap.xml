@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/postos-de-emissao-da-nova-identidade.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:05:00-03:00</news:publication_date>
+      <news:title>Postos de emissão da nova identidade terão horário reduzido em Parnaíba no fim do ano</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/pedra-do-sal-celebra-vencedoras-do-miss.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T17:00:00-03:00</news:publication_date>
+      <news:title>Pedra do Sal celebra vencedoras do Miss Regata após fim de semana de festa e tradição</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/homem-e-morto-facadas-em-ilha-grande-no.html</loc>
     <news:news>
       <news:publication>
@@ -219,17 +241,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T20:10:00-03:00</news:publication_date>
       <news:title>Ossada humana é encontrada em área de mata no interior do Piauí; Polícia Civil investiga</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/reporter-tem-celular-furtado-durante.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T16:44:54-03:00</news:publication_date>
-      <news:title>Repórter tem celular furtado durante entrada ao vivo no Rio e suspeito mostra o rosto na transmissão</news:title>
     </news:news>
   </url>
 </urlset>
