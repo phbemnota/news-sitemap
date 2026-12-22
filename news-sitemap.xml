@@ -35,6 +35,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-com-mandado-de-prisao-por-divida.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:15:00-03:00</news:publication_date>
+      <news:title>Homem com mandado de prisão por dívida de pensão alimentícia é preso no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/postos-de-emissao-da-nova-identidade.html</loc>
     <news:news>
       <news:publication>
@@ -219,17 +230,6 @@
       </news:publication>
       <news:publication_date>2026-12-20T16:13:00-03:00</news:publication_date>
       <news:title>INSS de dezembro começa terça (22); só finais 1 e 2 recebem antes do Natal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/prf-recupera-motocicleta-roubada-ha.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T11:00:00-03:00</news:publication_date>
-      <news:title>PRF recupera motocicleta roubada há mais de 20 anos e flagra condutor embriagado em Parnaíba</news:title>
     </news:news>
   </url>
 </urlset>
