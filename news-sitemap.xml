@@ -287,37 +287,4 @@
       <news:title>Homem é preso com sete tabletes de maconha durante abordagem no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/motociclista-e-preso-por-embriaguez-ao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T18:16:54-03:00</news:publication_date>
-      <news:title>Motociclista é preso por embriaguez ao volante e sem CNH no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/policia-apreende-125-porcoes-de-crack-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T18:06:00-03:00</news:publication_date>
-      <news:title>Polícia apreende 125 porções de crack e dinheiro durante ação no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/policia-prende-dois-homens-e-apreende.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T17:31:02-03:00</news:publication_date>
-      <news:title>Polícia prende dois homens e apreende revólver, munições e drogas no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
