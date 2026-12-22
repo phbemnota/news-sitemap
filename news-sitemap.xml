@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/mae-e-conduzida-delegacia-suspeita-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:20:00-03:00</news:publication_date>
+      <news:title>Mãe é conduzida à delegacia suspeita de agredir filho de 11 anos no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/piaui-deve-ter-calor-acima-da-media-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T13:00:00-03:00</news:publication_date>
+      <news:title>Piauí deve ter calor acima da média e chuvas irregulares no início de 2027, aponta Inmet</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/foguete-starship-da-spacex-e-visto-do.html</loc>
     <news:news>
       <news:publication>
