@@ -8,8 +8,41 @@
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T00:30:00-03:00</news:publication_date>
+      <news:publication_date>2026-12-23T09:05:00-03:00</news:publication_date>
       <news:title>PRF consegue liberação de carga de cenouras apreendida durante operação que encontrou 3,5 toneladas de drogas no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/restaurante-popular-de-parnaiba-tera.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:33:00-03:00</news:publication_date>
+      <news:title>Restaurante Popular de Parnaíba terá atendimento suspenso no Natal e Ano-Novo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/reparticoes-estaduais-fecham-nas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:29:00-03:00</news:publication_date>
+      <news:title>Repartições estaduais fecham nas vésperas de Natal e Ano Novo no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/pm-apreende-pistola-arma-de-choque-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T07:37:00-03:00</news:publication_date>
+      <news:title>PM apreende pistola, arma de choque e faca durante abordagem no Piauí</news:title>
     </news:news>
   </url>
   <url>
@@ -274,50 +307,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T12:00:00-03:00</news:publication_date>
       <news:title>MPF e MPPI articulam política permanente para proteger rios Poti e Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/recesso-do-forum-de-parnaiba-altera.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:22:00-03:00</news:publication_date>
-      <news:title>Recesso do Fórum de Parnaíba altera local das audiências de custódia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/motociclista-fica-ferido-apos-colisao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:12:00-03:00</news:publication_date>
-      <news:title>Motociclista fica ferido após colisão com porco de 50 kg na BR-343, em Buriti dos Lopes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/furto-de-equipamentos-de-energia-causa.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:10:00-03:00</news:publication_date>
-      <news:title>Furto de equipamentos de energia causa prejuízo de R$ 8,3 milhões e afeta 130 mil famílias no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/operacao-apreende-35-toneladas-de-skunk.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T09:10:00-03:00</news:publication_date>
-      <news:title>Operação apreende 3,5 toneladas de skunk avaliadas em R$ 140 milhões no Piauí</news:title>
     </news:news>
   </url>
 </urlset>
