@@ -287,26 +287,4 @@
       <news:title>PIAUÍ Suspeito de matar homem conhecido como “Mário D Grau” é preso</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/bancos-abrem-so-2-horas-na-vespera-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T12:20:00-03:00</news:publication_date>
-      <news:title>Bancos abrem só 2 horas na véspera de Natal; veja o que abre e fecha no fim de ano</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/mpf-e-mppi-articulam-politica.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T12:00:00-03:00</news:publication_date>
-      <news:title>MPF e MPPI articulam política permanente para proteger rios Poti e Parnaíba</news:title>
-    </news:news>
-  </url>
 </urlset>
