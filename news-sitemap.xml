@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/operacao-investiga-suspeitos-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T15:11:54-03:00</news:publication_date>
+      <news:title>Operação investiga suspeitos de negociar drogas e armas no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/idoso-de-77-anos-morre-apos-ser.html</loc>
     <news:news>
       <news:publication>
@@ -10,6 +21,17 @@
       </news:publication>
       <news:publication_date>2026-12-23T14:22:20-03:00</news:publication_date>
       <news:title>Idoso de 77 anos morre após ser atropelado na BR-316 no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-de-23-anos-e-preso-com-pistola-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T14:10:00-03:00</news:publication_date>
+      <news:title>Homem de 23 anos é preso com pistola e 23 munições no Piauí</news:title>
     </news:news>
   </url>
   <url>
@@ -263,17 +285,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T17:00:00-03:00</news:publication_date>
       <news:title>Pedra do Sal celebra vencedoras do Miss Regata após fim de semana de festa e tradição</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-morto-facadas-em-ilha-grande-no.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T15:00:00-03:00</news:publication_date>
-      <news:title>Homem é morto a facadas em Ilha Grande, no litoral do Piauí; suspeito fugiu</news:title>
     </news:news>
   </url>
 </urlset>
