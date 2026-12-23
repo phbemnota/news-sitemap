@@ -8,8 +8,41 @@
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T00:21:30-03:00</news:publication_date>
+      <news:publication_date>2026-12-23T00:30:00-03:00</news:publication_date>
       <news:title>PRF consegue liberação de carga de cenouras apreendida durante operação que encontrou 3,5 toneladas de drogas no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/mulher-e-conduzida-delegacia-apos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T00:25:00-03:00</news:publication_date>
+      <news:title>Mulher é conduzida à delegacia após tentativa de entrar com drogas em cadeia no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/onibus-com-46-passageiros-tomba-em.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T00:15:00-03:00</news:publication_date>
+      <news:title>Ônibus com 46 passageiros tomba em rodovia no Piauí e deixa seis pessoas feridas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/462-presos-recebem-autorizacao-para.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T00:05:00-03:00</news:publication_date>
+      <news:title>462 presos recebem autorização para saída temporária de Natal no Piauí</news:title>
     </news:news>
   </url>
   <url>
