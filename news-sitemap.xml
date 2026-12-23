@@ -287,26 +287,4 @@
       <news:title>Homem com mandado de prisão por dívida de pensão alimentícia é preso no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/postos-de-emissao-da-nova-identidade.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:05:00-03:00</news:publication_date>
-      <news:title>Postos de emissão da nova identidade terão horário reduzido em Parnaíba no fim do ano</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/pedra-do-sal-celebra-vencedoras-do-miss.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T17:00:00-03:00</news:publication_date>
-      <news:title>Pedra do Sal celebra vencedoras do Miss Regata após fim de semana de festa e tradição</news:title>
-    </news:news>
-  </url>
 </urlset>
