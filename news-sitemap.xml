@@ -276,15 +276,4 @@
       <news:title>Operação investiga esquema de falsos investimentos que movimentou R$ 355 milhões no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/piaui-suspeito-de-matar-homem-conhecido.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T13:10:00-03:00</news:publication_date>
-      <news:title>PIAUÍ Suspeito de matar homem conhecido como “Mário D Grau” é preso</news:title>
-    </news:news>
-  </url>
 </urlset>
