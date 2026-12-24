@@ -166,15 +166,4 @@
       <news:title>Mulher é presa após quebrar portão do Hospital Dirceu Arcoverde, em Parnaíba</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/dois-homens-sao-presos-em-acampamento.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T13:34:00-03:00</news:publication_date>
-      <news:title>Dois homens são presos em acampamento suspeito de tráfico de drogas na zona rural de Luís Correia</news:title>
-    </news:news>
-  </url>
 </urlset>
