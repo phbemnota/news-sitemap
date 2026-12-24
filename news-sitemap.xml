@@ -8,8 +8,19 @@
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T16:00:35-03:00</news:publication_date>
+      <news:publication_date>2026-12-24T01:09:00-03:00</news:publication_date>
       <news:title>Mulher é presa em Parnaíba durante cumprimento de mandado; revólver e munições são apreendidos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/piaui-incinera-35-toneladas-de-skunk.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T01:07:00-03:00</news:publication_date>
+      <news:title>Piauí incinera 3,5 toneladas de skunk avaliadas em mais de R$ 140 milhões</news:title>
     </news:news>
   </url>
   <url>
