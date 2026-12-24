@@ -221,48 +221,4 @@
       <news:title>Piauí deve ter calor acima da média e chuvas irregulares no início de 2027, aponta Inmet</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/foguete-starship-da-spacex-e-visto-do.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T12:05:00-03:00</news:publication_date>
-      <news:title>Foguete Starship da SpaceX é visto do PI e intriga moradores</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/parnaibano-laertte-araujo-levanta.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T12:03:00-03:00</news:publication_date>
-      <news:title>Parnaibano Laertte Araújo levanta plateia do Programa do Ratinho e garante nota máxima no “Dez ou Mil?”</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/incendio-atinge-residencia-e-deixa-uma.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T12:02:00-03:00</news:publication_date>
-      <news:title>Incêndio atinge residência e deixa uma pessoa morta em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/operacao-praiao-registra-879-acoes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T12:00:00-03:00</news:publication_date>
-      <news:title>Operação Praião registra 879 ações preventivas em praias e lagoas do litoral do Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
