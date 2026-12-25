@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/policias-prendem-investigado-por-roubos.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:54:37-03:00</news:publication_date>
+      <news:title>Polícias prendem investigado por roubos e apreendem arma em ação no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/suspeito-de-envolvimento-na-morte-da.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:07:00-03:00</news:publication_date>
+      <news:title>Suspeito de envolvimento na morte da influenciadora Rafaella Cabral é preso no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/suspeito-de-homicidio-e-preso-menos-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:05:00-03:00</news:publication_date>
+      <news:title>Suspeito de homicídio é preso menos de 24 horas após crime no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/foragido-do-sistema-prisional-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:03:00-03:00</news:publication_date>
+      <news:title>Foragido do sistema prisional é recapturado no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-com-mandado-de-prisao-e-detido.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T01:02:00-03:00</news:publication_date>
+      <news:title>Homem com mandado de prisão é detido com celular roubado no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/mensagem-de-natal-do-phb-em-nota.html</loc>
     <news:news>
       <news:publication>
