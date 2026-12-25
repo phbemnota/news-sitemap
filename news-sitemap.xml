@@ -166,15 +166,4 @@
       <news:title>Repartições estaduais fecham nas vésperas de Natal e Ano Novo no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/pm-apreende-pistola-arma-de-choque-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T07:37:00-03:00</news:publication_date>
-      <news:title>PM apreende pistola, arma de choque e faca durante abordagem no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
