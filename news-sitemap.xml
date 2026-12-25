@@ -144,26 +144,4 @@
       <news:title>Operação investiga suspeitos de negociar drogas e armas no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/idoso-de-77-anos-morre-apos-ser.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:22:20-03:00</news:publication_date>
-      <news:title>Idoso de 77 anos morre após ser atropelado na BR-316 no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-de-23-anos-e-preso-com-pistola-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T14:10:00-03:00</news:publication_date>
-      <news:title>Homem de 23 anos é preso com pistola e 23 munições no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
