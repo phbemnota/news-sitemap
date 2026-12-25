@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/aguas-do-mar-e-barcos-ancorados-compoem.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:52:59-03:00</news:publication_date>
+      <news:title>Águas do mar e barcos ancorados compõem paisagem da Pedra do Sal, em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/suspeito-de-roubar-idosa-de-84-anos-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:30:00-03:00</news:publication_date>
+      <news:title>Suspeito de roubar idosa de 84 anos é preso em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/mulher-e-presa-em-parnaiba-durante.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:09:00-03:00</news:publication_date>
+      <news:title>Mulher é presa em Parnaíba durante cumprimento de mandado; revólver e munições são apreendidos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/ipva-2027-no-piaui-tera-desconto-de-ate.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:00:00-03:00</news:publication_date>
+      <news:title>IPVA 2027 no Piauí terá desconto de até 10% para pagamento em cota única; veja as datas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/policias-prendem-investigado-por-roubos.html</loc>
     <news:news>
       <news:publication>
@@ -68,17 +112,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://www.phbemnota.com/2026/12/mulher-e-presa-em-parnaiba-durante.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T01:09:00-03:00</news:publication_date>
-      <news:title>Mulher é presa em Parnaíba durante cumprimento de mandado; revólver e munições são apreendidos</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.phbemnota.com/2026/12/piaui-incinera-35-toneladas-de-skunk.html</loc>
     <news:news>
       <news:publication>
@@ -131,39 +164,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T14:10:00-03:00</news:publication_date>
       <news:title>Homem de 23 anos é preso com pistola e 23 munições no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/prf-consegue-liberacao-de-carga-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T09:05:00-03:00</news:publication_date>
-      <news:title>PRF consegue liberação de carga de cenouras apreendida durante operação que encontrou 3,5 toneladas de drogas no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/restaurante-popular-de-parnaiba-tera.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T08:33:00-03:00</news:publication_date>
-      <news:title>Restaurante Popular de Parnaíba terá atendimento suspenso no Natal e Ano-Novo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/reparticoes-estaduais-fecham-nas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T08:29:00-03:00</news:publication_date>
-      <news:title>Repartições estaduais fecham nas vésperas de Natal e Ano Novo no Piauí</news:title>
     </news:news>
   </url>
 </urlset>
