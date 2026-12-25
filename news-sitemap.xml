@@ -122,15 +122,4 @@
       <news:title>Piauí incinera 3,5 toneladas de skunk avaliadas em mais de R$ 140 milhões</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/prf-inicia-operacao-natal-nas-rodovias.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T15:37:56-03:00</news:publication_date>
-      <news:title>PRF inicia Operação Natal nas rodovias federais com reforço na fiscalização</news:title>
-    </news:news>
-  </url>
 </urlset>
