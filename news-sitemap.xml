@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/neste-natal-delegado-charles-pessoa.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:16:21-03:00</news:publication_date>
+      <news:title>Neste Natal, delegado Charles Pessoa visita aterro sanitário de Parnaíba e prova comida de casal de catadores</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/padrasto-e-morto-facadas-durante.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T09:10:00-03:00</news:publication_date>
+      <news:title>Padrasto é morto a facadas durante discussão familiar em Parnaíba/PI; enteados são suspeitos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/mulher-e-presa-durante-operacao.html</loc>
     <news:news>
       <news:publication>
