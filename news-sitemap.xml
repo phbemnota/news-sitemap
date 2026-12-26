@@ -144,26 +144,4 @@
       <news:title>Homem com mandado de prisão é detido com celular roubado no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/mensagem-de-natal-do-phb-em-nota.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T01:12:00-03:00</news:publication_date>
-      <news:title>Mensagem de Natal do PHB em Nota</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/piaui-incinera-35-toneladas-de-skunk.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T01:07:00-03:00</news:publication_date>
-      <news:title>Piauí incinera 3,5 toneladas de skunk avaliadas em mais de R$ 140 milhões</news:title>
-    </news:news>
-  </url>
 </urlset>
