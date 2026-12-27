@@ -155,15 +155,4 @@
       <news:title>Polícia Civil prende suspeito de envolvimento em roubo de ouro no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/cinquentinhas-precisam-de-placa-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T18:20:30-03:00</news:publication_date>
-      <news:title>Cinquentinhas precisam de placa e habilitação para circular; multa para quem andar irregular é de R$ 293,47</news:title>
-    </news:news>
-  </url>
 </urlset>
