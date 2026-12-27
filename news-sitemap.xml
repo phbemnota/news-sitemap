@@ -122,15 +122,4 @@
       <news:title>IPVA 2027 no Piauí terá desconto de até 10% para pagamento em cota única; veja as datas</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/policias-prendem-investigado-por-roubos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T01:54:37-03:00</news:publication_date>
-      <news:title>Polícias prendem investigado por roubos e apreendem arma em ação no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
