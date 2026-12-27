@@ -78,26 +78,4 @@
       <news:title>Cinquentinhas precisam de placa e habilitação para circular; multa para quem andar irregular é de R$ 293,47</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/aguas-do-mar-e-barcos-ancorados-compoem.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:52:59-03:00</news:publication_date>
-      <news:title>Águas do mar e barcos ancorados compõem paisagem da Pedra do Sal, em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/suspeito-de-roubar-idosa-de-84-anos-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:30:00-03:00</news:publication_date>
-      <news:title>Suspeito de roubar idosa de 84 anos é preso em Parnaíba</news:title>
-    </news:news>
-  </url>
 </urlset>
