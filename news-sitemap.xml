@@ -100,26 +100,4 @@
       <news:title>Suspeito de roubar idosa de 84 anos é preso em Parnaíba</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/mulher-e-presa-em-parnaiba-durante.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:09:00-03:00</news:publication_date>
-      <news:title>Mulher é presa em Parnaíba durante cumprimento de mandado; revólver e munições são apreendidos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/ipva-2027-no-piaui-tera-desconto-de-ate.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T08:00:00-03:00</news:publication_date>
-      <news:title>IPVA 2027 no Piauí terá desconto de até 10% para pagamento em cota única; veja as datas</news:title>
-    </news:news>
-  </url>
 </urlset>
