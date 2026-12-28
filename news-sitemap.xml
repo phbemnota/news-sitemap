@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/motocicleta-yamaha-lander-e-encontrada.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T09:33:00-03:00</news:publication_date>
+      <news:title>Motocicleta Yamaha Lander é encontrada abandonada no bairro São Francisco, em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-suspeito-de-ameacar.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T09:30:00-03:00</news:publication_date>
+      <news:title>Homem é preso suspeito de ameaçar vizinho e jogar pedras contra residência em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/corpo-em-avancado-estado-de.html</loc>
     <news:news>
       <news:publication>
@@ -153,28 +175,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T10:03:00-03:00</news:publication_date>
       <news:title>Neste Natal, delegado Charles Pessoa visita aterro sanitário de Parnaíba e prova comida de casal de catadores</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/padrasto-e-morto-facadas-durante.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T09:20:00-03:00</news:publication_date>
-      <news:title>Padrasto é morto a facadas durante discussão familiar em Parnaíba/PI; enteados são suspeitos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/reveillon-em-parnaiba-tera-solange.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T09:10:00-03:00</news:publication_date>
-      <news:title>Réveillon em Parnaíba terá Solange Almeida, Seu Desejo e shows na Pedra do Sal</news:title>
     </news:news>
   </url>
 </urlset>
