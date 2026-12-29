@@ -2,14 +2,36 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/policia-prende-homem-por-ameacas-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T11:08:00-03:00</news:publication_date>
+      <news:title>Polícia prende homem por ameaças e ofensas ao delegado Ayslan Magalhães pelas redes sociais em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/prf-prende-homem-armado-e-recupera-moto.html</loc>
     <news:news>
       <news:publication>
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-29T10:46:18-03:00</news:publication_date>
+      <news:publication_date>2026-12-29T11:07:00-03:00</news:publication_date>
       <news:title>PRF prende homem armado e recupera moto roubada durante fiscalização em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/irmaos-de-13-e-15-anos-admitem-ter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T11:00:00-03:00</news:publication_date>
+      <news:title>Irmãos de 13 e 15 anos admitem ter matado padrasto no Natal e alegam legítima defesa em Parnaíba</news:title>
     </news:news>
   </url>
   <url>
@@ -43,6 +65,28 @@
       </news:publication>
       <news:publication_date>2026-12-29T10:00:00-03:00</news:publication_date>
       <news:title>Dois homens são presos suspeitos de tráfico de drogas durante operação no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/prf-recupera-jeep-compass-roubado-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:10:00-03:00</news:publication_date>
+      <news:title>PRF recupera Jeep Compass roubado e apreende arma de fogo durante fiscalização no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/prefeitura-no-piaui-abre-concurso-com.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T09:00:00-03:00</news:publication_date>
+      <news:title>Prefeitura no Piauí abre concurso com 117 vagas e salários de até R$ 7,7 mil</news:title>
     </news:news>
   </url>
   <url>
@@ -197,50 +241,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T20:02:00-03:00</news:publication_date>
       <news:title>Nova lei da CNH muda renovação para motoristas de 18 a 69 anos; veja quem tem direito</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-em-parnaiba-por-suspeita.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:14:38-03:00</news:publication_date>
-      <news:title>Homem é preso em Parnaíba por suspeita de descumprir medida protetiva e ameaçar mulher</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/capotamento-de-suv-deixa-dois.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T11:03:09-03:00</news:publication_date>
-      <news:title>Capotamento de SUV deixa dois passageiros feridos na BR-402, em Luís Correia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-de-31-anos-e-morto-tiros-na-zona.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:55:00-03:00</news:publication_date>
-      <news:title>Homem de 31 anos é morto a tiros na zona rural de Luís Correia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-apos-furtar-viatura-da.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:52:12-03:00</news:publication_date>
-      <news:title>Homem é preso após furtar viatura da Polícia Militar e provocar capotamento no Piauí</news:title>
     </news:news>
   </url>
 </urlset>
