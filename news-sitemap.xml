@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/policia-encontra-mudas-de-maconha-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:40:00-03:00</news:publication_date>
+      <news:title>Polícia encontra mudas de maconha e dinheiro em acampamento na zona rural de Luís Correia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/policia-civil-cumpre-mandado-de-prisao_01201164709.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T17:10:00-03:00</news:publication_date>
+      <news:title>Polícia Civil cumpre mandado de prisão por estupro de vulnerável na Ilha de Santa Isabel, em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/suspeito-morre-em-troca-de-tiros-com.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:25:00-03:00</news:publication_date>
+      <news:title>Suspeito morre em troca de tiros com policias após assaltar padaria em cidade no PI, afirma PM</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/homem-e-preso-suspeito-de-estuprar.html</loc>
     <news:news>
       <news:publication>
