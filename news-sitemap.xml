@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/prf-prende-homem-armado-e-recupera-moto.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:46:18-03:00</news:publication_date>
+      <news:title>PRF prende homem armado e recupera moto roubada durante fiscalização em Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/mais-de-300-tartarugas-foram.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:39:54-03:00</news:publication_date>
+      <news:title>Mais de 300 tartarugas foram encontradas mortas em praias do Piauí em 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/foragido-suspeito-de-homicidio-em-bar.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:28:07-03:00</news:publication_date>
+      <news:title>Foragido suspeito de homicídio em bar de São Paulo é preso no interior do Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/dois-homens-sao-presos-suspeitos-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T10:00:00-03:00</news:publication_date>
+      <news:title>Dois homens são presos suspeitos de tráfico de drogas durante operação no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/camara-de-parnaiba-realizara-posse-da.html</loc>
     <news:news>
       <news:publication>
@@ -197,50 +241,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T10:52:12-03:00</news:publication_date>
       <news:title>Homem é preso após furtar viatura da Polícia Militar e provocar capotamento no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/dois-homens-sao-conduzidos-delegacia.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:44:44-03:00</news:publication_date>
-      <news:title>Dois homens são conduzidos à delegacia após recuperação de celulares com restrições no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-com-214-porcoes-de-crack.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T10:11:44-03:00</news:publication_date>
-      <news:title>Homem é preso com 214 porções de crack durante abordagem policial no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/motorista-e-preso-por-embriaguez-ao.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:59:00-03:00</news:publication_date>
-      <news:title>Motorista é preso por embriaguez ao volante após dirigir carreta com criança de 7 anos no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/piaui-tera-12-feriados-e-8-pontos.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T09:43:10-03:00</news:publication_date>
-      <news:title>Piauí terá 12 feriados e 8 pontos facultativos em 2027; confira as datas</news:title>
     </news:news>
   </url>
 </urlset>
