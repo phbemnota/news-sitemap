@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/daniel-jackson-divulga-video-com.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T21:04:37-03:00</news:publication_date>
+      <news:title>Daniel Jackson divulga vídeo com retrospectiva dos quatro anos à frente da Câmara de Parnaíba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/policia-encontra-mudas-de-maconha-e.html</loc>
     <news:news>
       <news:publication>
@@ -54,6 +65,17 @@
       </news:publication>
       <news:publication_date>2026-12-29T16:05:00-03:00</news:publication_date>
       <news:title>Homem condenado por tráfico de drogas no Distrito Federal é preso no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/quarta-30-e-o-ultimo-dia-do-ano-para.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T16:00:00-03:00</news:publication_date>
+      <news:title>Quarta (30) é o último dia do ano para tirar a nova identidade em Parnaíba e sacar o abono do PIS/Pasep</news:title>
     </news:news>
   </url>
   <url>
@@ -241,17 +263,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T09:30:00-03:00</news:publication_date>
       <news:title>Homem é preso suspeito de ameaçar vizinho e jogar pedras contra residência em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/corpo-em-avancado-estado-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T21:20:03-03:00</news:publication_date>
-      <news:title>Corpo em avançado estado de decomposição é encontrado em área de mata em Parnaíba</news:title>
     </news:news>
   </url>
 </urlset>
