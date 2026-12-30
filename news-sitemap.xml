@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/rafael-fonteles-governador-reeleito-do.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T19:28:29-03:00</news:publication_date>
+      <news:title>Rafael Fonteles, governador reeleito do Piauí, será o novo ministro da Educação do governo Lula</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/homem-e-baleado-no-bairro-mendonca.html</loc>
     <news:news>
       <news:publication>
