@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/alistamento-militar-2027-comeca-em.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:09:38-03:00</news:publication_date>
+      <news:title>Alistamento militar 2027 começa em janeiro; veja quem deve se inscrever e como fazer</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/operacao-policial-conduz-quatro-pessoas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:50:35-03:00</news:publication_date>
+      <news:title>Operação policial conduz quatro pessoas após apreensão de drogas no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/cinco-homens-sao-presos-suspeitos-de_01721445083.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:40:43-03:00</news:publication_date>
+      <news:title>Cinco homens são presos suspeitos de aplicar golpe com notas fiscais falsas no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/homem-e-preso-apos-assalto-panificadora.html</loc>
     <news:news>
       <news:publication>
@@ -10,6 +43,17 @@
       </news:publication>
       <news:publication_date>2026-12-30T11:01:22-03:00</news:publication_date>
       <news:title>Homem é preso após assalto a panificadora e confronto com a PM no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/caminhao-tomba-na-br-343-e-motorista.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:30:00-03:00</news:publication_date>
+      <news:title>Caminhão tomba na BR-343 e motorista fica ferido no Piauí</news:title>
     </news:news>
   </url>
   <url>
