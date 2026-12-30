@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-apos-assalto-panificadora.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T11:01:22-03:00</news:publication_date>
+      <news:title>Homem é preso após assalto a panificadora e confronto com a PM no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/daniel-jackson-divulga-video-com.html</loc>
     <news:news>
       <news:publication>
@@ -230,17 +241,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T13:50:00-03:00</news:publication_date>
       <news:title>Polícia apreende pistola, drogas e duas motocicletas durante operação no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/motocicleta-yamaha-lander-e-encontrada.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:50:00-03:00</news:publication_date>
-      <news:title>Motocicleta Yamaha Lander é encontrada abandonada no bairro São Francisco, em Parnaíba</news:title>
     </news:news>
   </url>
 </urlset>
