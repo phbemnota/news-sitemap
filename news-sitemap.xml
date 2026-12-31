@@ -8,8 +8,30 @@
         <news:name>PHB em Nota</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T10:22:01-03:00</news:publication_date>
+      <news:publication_date>2026-12-31T11:20:00-03:00</news:publication_date>
       <news:title>Operação prende 12 pessoas e apreende dois fuzis e drogas no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/operacao-prende-nove-pessoas-por.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:10:00-03:00</news:publication_date>
+      <news:title>Operação prende nove pessoas por tráfico de drogas no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2026/12/bolsa-familia-biometria-e-prorrogada.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:27:00-03:00</news:publication_date>
+      <news:title>Bolsa Família: biometria é prorrogada até junho de 2027 e pagamento de janeiro sai em quatro dias; veja as datas pelo NIS</news:title>
     </news:news>
   </url>
   <url>
@@ -175,39 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T16:00:00-03:00</news:publication_date>
       <news:title>Quarta (30) é o último dia do ano para tirar a nova identidade em Parnaíba e sacar o abono do PIS/Pasep</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/policia-prende-homem-por-ameacas-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:08:00-03:00</news:publication_date>
-      <news:title>Polícia prende homem por ameaças e ofensas ao delegado Ayslan Magalhães pelas redes sociais em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/prf-prende-homem-armado-e-recupera-moto.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:07:00-03:00</news:publication_date>
-      <news:title>PRF prende homem armado e recupera moto roubada durante fiscalização em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/irmaos-de-13-e-15-anos-admitem-ter.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:00:00-03:00</news:publication_date>
-      <news:title>Irmãos de 13 e 15 anos admitem ter matado padrasto no Natal e alegam legítima defesa em Parnaíba</news:title>
     </news:news>
   </url>
 </urlset>
