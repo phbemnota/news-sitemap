@@ -166,15 +166,4 @@
       <news:title>Daniel Jackson divulga vídeo com retrospectiva dos quatro anos à frente da Câmara de Parnaíba</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/policia-encontra-mudas-de-maconha-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:40:00-03:00</news:publication_date>
-      <news:title>Polícia encontra mudas de maconha e dinheiro em acampamento na zona rural de Luís Correia</news:title>
-    </news:news>
-  </url>
 </urlset>
