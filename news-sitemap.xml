@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2026/12/operacao-prende-12-pessoas-e-apreende.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:22:01-03:00</news:publication_date>
+      <news:title>Operação prende 12 pessoas e apreende dois fuzis e drogas no Piauí</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2026/12/rafael-fonteles-governador-reeleito-do.html</loc>
     <news:news>
       <news:publication>
@@ -197,39 +208,6 @@
       </news:publication>
       <news:publication_date>2026-12-29T11:00:00-03:00</news:publication_date>
       <news:title>Irmãos de 13 e 15 anos admitem ter matado padrasto no Natal e alegam legítima defesa em Parnaíba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/mais-de-300-tartarugas-foram.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:39:54-03:00</news:publication_date>
-      <news:title>Mais de 300 tartarugas foram encontradas mortas em praias do Piauí em 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/foragido-suspeito-de-homicidio-em-bar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:28:07-03:00</news:publication_date>
-      <news:title>Foragido suspeito de homicídio em bar de São Paulo é preso no interior do Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/dois-homens-sao-presos-suspeitos-de.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:00:00-03:00</news:publication_date>
-      <news:title>Dois homens são presos suspeitos de tráfico de drogas durante operação no Piauí</news:title>
     </news:news>
   </url>
 </urlset>
