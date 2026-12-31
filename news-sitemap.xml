@@ -232,26 +232,4 @@
       <news:title>Dois homens são presos suspeitos de tráfico de drogas durante operação no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/prf-recupera-jeep-compass-roubado-e.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T09:10:00-03:00</news:publication_date>
-      <news:title>PRF recupera Jeep Compass roubado e apreende arma de fogo durante fiscalização no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/prefeitura-no-piaui-abre-concurso-com.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T09:00:00-03:00</news:publication_date>
-      <news:title>Prefeitura no Piauí abre concurso com 117 vagas e salários de até R$ 7,7 mil</news:title>
-    </news:news>
-  </url>
 </urlset>
