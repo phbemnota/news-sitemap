@@ -188,48 +188,4 @@
       <news:title>Polícia Civil cumpre mandado de prisão por estupro de vulnerável na Ilha de Santa Isabel, em Parnaíba</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/suspeito-morre-em-troca-de-tiros-com.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:25:00-03:00</news:publication_date>
-      <news:title>Suspeito morre em troca de tiros com policias após assaltar padaria em cidade no PI, afirma PM</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-e-preso-suspeito-de-estuprar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:20:00-03:00</news:publication_date>
-      <news:title>Homem é preso suspeito de estuprar a própria filha adolescente no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/homem-condenado-por-trafico-de-drogas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:05:00-03:00</news:publication_date>
-      <news:title>Homem condenado por tráfico de drogas no Distrito Federal é preso no Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/quarta-30-e-o-ultimo-dia-do-ano-para.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T16:00:00-03:00</news:publication_date>
-      <news:title>Quarta (30) é o último dia do ano para tirar a nova identidade em Parnaíba e sacar o abono do PIS/Pasep</news:title>
-    </news:news>
-  </url>
 </urlset>
