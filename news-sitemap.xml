@@ -133,15 +133,4 @@
       <news:title>Homem é preso após assalto a panificadora e confronto com a PM no Piauí</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/caminhao-tomba-na-br-343-e-motorista.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:30:00-03:00</news:publication_date>
-      <news:title>Caminhão tomba na BR-343 e motorista fica ferido no Piauí</news:title>
-    </news:news>
-  </url>
 </urlset>
