@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2027/01/ronaldo-prado-assume-presidencia-da.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:10:00-03:00</news:publication_date>
+      <news:title>Ronaldo Prado assume presidência da Câmara de Parnaíba para o biênio 2027/2028</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2027/01/kitesurfista-e-resgatado-por-equipe.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:50:00-03:00</news:publication_date>
+      <news:title>Kitesurfista é resgatado por equipe aérea da Polícia Militar na praia do Coqueiro</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2027/01/homem-que-morreu-carbonizado-apos-carro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:20:00-03:00</news:publication_date>
+      <news:title>Homem que morreu carbonizado após carro bater em poste em Luís Correia ia passar Réveillon com a família</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2027/01/defesa-civil-alerta-para-sequencia-de.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:10:00-03:00</news:publication_date>
+      <news:title>Defesa Civil alerta para sequência de temporais no Piauí de domingo a quarta-feira</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2027/01/duas-pessoas-sao-presas-com-drogas-e.html</loc>
     <news:news>
       <news:publication>
@@ -98,17 +142,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T09:58:00-03:00</news:publication_date>
       <news:title>Suspeito de latrocínio é preso após ser localizado no  Piauí</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.phbemnota.com/2026/12/bolsa-familia-biometria-e-prorrogada.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>PHB em Nota</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:27:00-03:00</news:publication_date>
-      <news:title>Bolsa Família: biometria é prorrogada até junho de 2027 e pagamento de janeiro sai em quatro dias; veja as datas pelo NIS</news:title>
     </news:news>
   </url>
 </urlset>
