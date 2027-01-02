@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.phbemnota.com/2027/01/duas-pessoas-sao-presas-com-drogas-e.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T00:54:00-03:00</news:publication_date>
+      <news:title>Duas pessoas são presas com drogas e dinheiro durante operação em Cajueiro da Praia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.phbemnota.com/2027/01/litoral-do-piaui-chega-2027-sem-mortes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>PHB em Nota</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T00:53:56-03:00</news:publication_date>
+      <news:title>Litoral do Piauí chega a 2027 sem mortes por afogamento durante operação dos bombeiros</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.phbemnota.com/2027/01/policia-apreende-pistola-com-numeracao.html</loc>
     <news:news>
       <news:publication>
